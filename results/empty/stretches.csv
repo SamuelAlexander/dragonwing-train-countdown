@@ -1,0 +1,20 @@
+clip,source_file,from_s,to_s,kind,setup_s,view,source,credit_and_license,note,counts,refused_because
+e341390,p341390.mp4,0,21.5,elsewhere,0,bridge A,https://pixabay.com/videos/id-341390/,"MUPHFI, Pixabay content license",a train comes on the next track,yes,
+e341391,p341391.mp4,0,17.5,leaving,10,bridge A,https://pixabay.com/videos/id-341391/,"MUPHFI, Pixabay content license",the train on the left track drives away,yes,
+e341392,p341392.mp4,0,24.5,elsewhere,0,bridge A looking right,https://pixabay.com/videos/id-341392/,"MUPHFI, Pixabay content license",a train comes on the next track,yes,
+e341393,p341393.mp4,0,45.5,leaving,30,bridge B,https://pixabay.com/videos/id-341393/,"MUPHFI, Pixabay content license",a train comes from under the bridge and drives away,yes,
+e341396,p341396.mp4,31,67.5,leaving,25,bridge B,https://pixabay.com/videos/id-341396/,"MUPHFI, Pixabay content license",the second of two trains drives away,yes,
+e218494,p218494.mp4,0,12.5,leaving,0,bridge C,https://pixabay.com/videos/id-218494/,"MUPHFI, Pixabay content license",a train comes from under the bridge and drives away,yes,
+e221838,p221838.mp4,0,32.5,leaving,0,bridge C,https://pixabay.com/videos/id-221838/,"MUPHFI, Pixabay content license",a train comes from under the bridge and drives away,yes,
+e380959,p380959.mp4,0,78.5,leaving,0,bridge D,https://pixabay.com/videos/id-380959/,"wforster1, Pixabay content license",black and white; trains come and go on the tracks beside the marked one,yes,
+e9322,p9322.mp4,0,11.5,leaving,11,bridge E,https://pixabay.com/videos/id-9322/,"rossross, Pixabay content license",an Underground train drives away,yes,
+e255747,p255747.medium.mp4,0,12.5,elsewhere,0,bridge F,https://pixabay.com/videos/id-255747/,"Richard_Gapinski, Pixabay content license",a freight train passes on the next track,yes,
+e59447fa1,59447fa1.webm,24,70,empty,1,hillside,https://commons.wikimedia.org/wiki/File:854_Krystofovo_Udoli.webm,"see the file page, CC BY-SA 3.0",curve in a village; no train in the stretch,yes,
+e170484,p170484.medium.mp4,15.5,32,leaving,14,low 1,https://pixabay.com/videos/id-170484/,"Matthias_Groeneveld, Pixabay content license",a double-decker drives away,no,rails too shallow to mark by eye
+e7727,p7727.mp4,0,24,empty,0,low 2,https://pixabay.com/videos/id-7727/,"1837081, Pixabay content license",snow,no,"rail edges under snow, my marks do not lie on the rails"
+e77946,p77946.mp4,0,29.5,elsewhere,0,platform 1,https://pixabay.com/videos/id-77946/,"Jack4ac22, Pixabay content license",a train comes on the next track,yes,
+e121375,p121375.mp4,0,33.5,empty,0,platform 2,https://pixabay.com/videos/id-121375/,"Sarowar2222, Pixabay content license",vertical picture; no train in the stretch,yes,
+e1441977e,1441977e.webm,0,17,empty,0,platform 3,https://commons.wikimedia.org/wiki/File:VTA_light_rail_arriving_at_Hamilton_station.webm,"see the file page, CC BY-SA 4.0",vertical picture,no,"its train is in view after about 5 s, on the marked track"
+ec23cbae2,c23cbae2.webm,0,52,elsewhere,0,platform 4,https://commons.wikimedia.org/wiki/File:ČD_Class_151.webm,"see the file page, CC BY-SA 3.0",busy station; a train comes slowly on another track,yes,
+ea7a96c84,a7a96c84.webm,25,44.5,leaving,18,platform 5,https://commons.wikimedia.org/wiki/File:ČD_Class_841.webm,"see the file page, CC BY-SA 3.0",a train drives away into a tunnel,no,"rails too shallow, the marks give no usable track"
+e29279051,29279051.webm,0,14,empty,0,trackside,https://commons.wikimedia.org/wiki/File:D1-644-631.webm,"see the file page, CC BY 3.0",a train comes after the stretch,no,"seen from the side, the rails lie a few pixels apart"

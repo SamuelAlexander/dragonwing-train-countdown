@@ -1,0 +1,46 @@
+51200
+ok: 27 real configs; read by the code but set by none of them: click_px crops gauge_order hfov_deg mid_order
+Thu Dec 24 17:00:42 UTC 2026
+
+real	1m35.176s
+user	8m25.473s
+sys	1m28.053s
+gimcheon w8a8: 31 frames, 0 not registered, 3 s -> results/detect/gimcheon.w8a8.c320.csv
+gimcheon w8a8: 31 frames, 0 not registered, 3 s -> results/detect/gimcheon.w8a8.csv
+jp48589 w8a8: 27 frames, 0 not registered, 2 s -> results/detect/jp48589.w8a8.c320.csv
+jp48589 w8a8: 27 frames, 0 not registered, 3 s -> results/detect/jp48589.w8a8.csv
+red15524 w8a8: 28 frames, 0 not registered, 4 s -> results/detect/red15524.w8a8.c320.csv
+red15524 w8a8: 28 frames, 0 not registered, 5 s -> results/detect/red15524.w8a8.csv
+sim_c1 w8a8: 63 frames, 0 not registered, 4 s -> results/detect/sim_c1.w8a8.c320.csv
+sim_c1 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c1.w8a8.csv
+sim_c2 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c2.w8a8.c320.csv
+sim_c2 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c2.w8a8.csv
+sim_c3 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c3.w8a8.c320.csv
+sim_c3 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c3.w8a8.csv
+sim_c4 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c4.w8a8.c320.csv
+sim_c4 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c4.w8a8.csv
+sim_c5 w8a8: 63 frames, 0 not registered, 4 s -> results/detect/sim_c5.w8a8.c320.csv
+sim_c5 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c5.w8a8.csv
+sim_c6 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c6.w8a8.c320.csv
+sim_c6 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c6.w8a8.csv
+sim_c7 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c7.w8a8.c320.csv
+sim_c7 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c7.w8a8.csv
+sim_c8 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c8.w8a8.c320.csv
+sim_c8 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_c8.w8a8.csv
+sim_l1 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l1.w8a8.c320.csv
+sim_l1 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l1.w8a8.csv
+sim_l2 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l2.w8a8.c320.csv
+sim_l2 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l2.w8a8.csv
+sim_l3 w8a8: 63 frames, 0 not registered, 4 s -> results/detect/sim_l3.w8a8.c320.csv
+sim_l3 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l3.w8a8.csv
+sim_l4 w8a8: 63 frames, 0 not registered, 4 s -> results/detect/sim_l4.w8a8.c320.csv
+sim_l4 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l4.w8a8.csv
+sim_l5 w8a8: 74 frames, 0 not registered, 5 s -> results/detect/sim_l5.w8a8.c320.csv
+sim_l5 w8a8: 74 frames, 0 not registered, 6 s -> results/detect/sim_l5.w8a8.csv
+sim_l6 w8a8: 63 frames, 0 not registered, 4 s -> results/detect/sim_l6.w8a8.c320.csv
+sim_l6 w8a8: 63 frames, 0 not registered, 5 s -> results/detect/sim_l6.w8a8.csv
+uk218495 w8a8: 28 frames, 0 not registered, 4 s -> results/detect/uk218495.w8a8.c320.csv
+uk218495 w8a8: 28 frames, 0 not registered, 4 s -> results/detect/uk218495.w8a8.csv
+uk341394 w8a8: 71 frames, 0 not registered, 11 s -> results/detect/uk341394.w8a8.c320.csv
+uk341394 w8a8: 71 frames, 0 not registered, 11 s -> results/detect/uk341394.w8a8.csv
+38

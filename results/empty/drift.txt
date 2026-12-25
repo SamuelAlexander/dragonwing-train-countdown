@@ -1,0 +1,14 @@
+e341390    elsewhere  21.5 s | lost 0 of 14, inliers min 514, residual max 1.71 px | moves up to 0.8 % of the width, scale 1.000 to 1.002
+e341391    leaving    17.5 s | lost 0 of 14, inliers min 570, residual max 1.31 px | moves up to 0.1 % of the width, scale 1.000 to 1.000
+e341392    elsewhere  24.5 s | lost 0 of 14, inliers min 549, residual max 1.64 px | moves up to 0.8 % of the width, scale 0.999 to 1.001
+e341393    leaving    45.5 s | lost 0 of 14, inliers min 794, residual max 1.46 px | moves up to 0.2 % of the width, scale 1.000 to 1.001
+e341396    leaving    36.5 s | lost 0 of 14, inliers min 787, residual max 0.85 px | moves up to 0.2 % of the width, scale 1.000 to 1.001
+e218494    leaving    12.5 s | lost 0 of 14, inliers min 402, residual max 1.61 px | moves up to 1.6 % of the width, scale 0.999 to 1.002
+e221838    leaving    32.5 s | lost 0 of 14, inliers min 454, residual max 1.70 px | moves up to 1.2 % of the width, scale 0.999 to 1.003
+e59447fa1  empty      46.0 s | lost 0 of 14, inliers min 804, residual max 1.60 px | moves up to 0.2 % of the width, scale 0.999 to 1.002
+e380959    leaving    78.5 s | lost 0 of 14, inliers min 1075, residual max 1.61 px | moves up to 0.8 % of the width, scale 1.000 to 1.001
+e9322      leaving    11.5 s | lost 0 of 14, inliers min 447, residual max 1.68 px | moves up to 5.6 % of the width, scale 0.993 to 1.004
+e255747    elsewhere  12.5 s | lost 0 of 14, inliers min 270, residual max 1.94 px | moves up to 1.7 % of the width, scale 1.000 to 1.012
+e77946     elsewhere  29.5 s | lost 0 of 14, inliers min 326, residual max 1.80 px | moves up to 0.2 % of the width, scale 0.997 to 1.001
+e121375    empty      33.5 s | lost 0 of 14, inliers min 118, residual max 1.50 px | moves up to 13.4 % of the width, scale 0.998 to 1.010
+ec23cbae2  elsewhere  52.0 s | lost 0 of 14, inliers min 831, residual max 0.24 px | moves up to 0.0 % of the width, scale 1.000 to 1.000

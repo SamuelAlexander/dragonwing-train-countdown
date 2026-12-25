@@ -1,0 +1,32 @@
+{
+ "clip_page_off": "106 frames/s",
+ "clip_page_on": "107 frames/s",
+ "clip_default_mode": "75 frames/s",
+ "usb_camera": "14.6 frames/s",
+ "boxes_matched": "98.3 %",
+ "boxes": "1184 of 1205",
+ "forecast": {
+  "real": {
+   "both": 43,
+   "median": "0.09 s",
+   "largest": "0.47 s",
+   "only_app": 3,
+   "only_test": 1
+  },
+  "simulated": {
+   "both": 304,
+   "median": "0.17 s",
+   "largest": "2.50 s",
+   "only_app": 5,
+   "only_test": 8
+  }
+ },
+ "site_example": {
+  "shows_a_train_for": "19.1 s",
+  "rule": "20 s",
+  "left_with_number": "13.1 s",
+  "enough": false
+ },
+ "number_after_slowest": "5.8 s",
+ "site_check_farthest": "1.12 %"
+}

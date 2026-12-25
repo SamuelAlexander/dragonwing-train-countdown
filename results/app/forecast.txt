@@ -1,0 +1,18 @@
+$ python tests/app_forecast.py
+`likely` of the app minus the saved run's, seconds, on frames where both show a number; then frames where only one does; only before the arrival set in the config
+clip      registration  | both  median diff  median |diff|  90 %  largest |diff| | only the app  only the saved run | first number, s in the clip: app, saved
+gimcheon  steady        |    5        +0.12           0.12  0.36            0.46 |            1                   0 | 7.67, 7.67
+jp48589   steady        |    8        -0.00           0.01  0.37            0.40 |            2                   0 | 5.00, 5.67
+red15524  steady        |   14        +0.02           0.10  0.35            0.42 |            0                   1 | 3.00, 3.00
+sim_c1    fixed camera  |   40        +0.35           0.41  1.02            1.31 |            0                   0 | 6.67, 6.67
+sim_c2    fixed camera  |   44        +0.01           0.16  0.71            2.50 |            0                   3 | 5.33, 4.33
+sim_c3    fixed camera  |   39        -0.02           0.24  0.56            1.58 |            0                   2 | 7.00, 6.33
+sim_c4    fixed camera  |   40        +0.00           0.15  0.43            1.04 |            0                   2 | 6.67, 6.00
+sim_c5    fixed camera  |   29        -0.03           0.14  0.45            0.72 |            2                   0 | 9.67, 10.33
+sim_c6    fixed camera  |   43        -0.02           0.21  0.72            1.54 |            0                   1 | 5.67, 5.33
+sim_c7    fixed camera  |   38        +0.00           0.10  0.40            1.31 |            1                   0 | 7.00, 7.00
+sim_c8    fixed camera  |   31        +0.00           0.23  0.95            1.39 |            2                   0 | 8.33, 9.00
+uk218495  steady        |   16        +0.00           0.09  0.35            0.46 |            0                   0 | 3.00, 3.00
+simulated  8 clips      |  304        +0.00           0.17  0.67            2.50 |            5                   8
+real       4 clips      |   43        +0.00           0.09  0.38            0.46 |            3                   1
+all       12 clips      |  347        +0.00           0.16  0.61            2.50 |            8                   9

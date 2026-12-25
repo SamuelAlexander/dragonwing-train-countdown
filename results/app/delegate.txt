@@ -1,0 +1,8 @@
+$ python3 app/server.py --source app/clips/s1_C1.mp4 --config sim_c1 --fps 3 --no-page   (lines about the delegate)
+VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+RUN {"clip": "sim_c1", "decoded": 66, "frames": 66, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 6.07, "start_s": 0.23, "frames_per_s": 10.7, "model_runs_per_s": 32.1, "python_ms_mean": 91.1, "python_ms_worst": 123.7, "register_ms_mean": 0, "delay_ms_median": null, "delay_ms_worst": null, "page": "off", "error": null}
+ <E> Failed to set powerConfig with error 0x32ce
+ <E> Failed to set powerConfig with error 0x32ce
+ <E> Failed to set powerConfig with error 0x32ce

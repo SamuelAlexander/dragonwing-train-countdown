@@ -1,0 +1,20 @@
+$ python app/site_check.py --against-truth
+Distances along the track by app/site_check.py against the simulated clips' true ones (truth.json, `rails`). The rails in configs/sim_*.json come from the 3D scene, not from clicks: this checks the geometry, and hand-clicked rails will do worse.
+At every true point beyond the line: |error| in % of the true distance, median and largest. Then the farthest distance the site check would give, against the true distance at that row.
+clip   true lens | with the true lens angle     | one known distance (the point nearest 100 m) | lens guessed 60 deg | farthest: ours, true, error
+sim_c1   51.3    |  0.22 %   0.24 %            |  0.01 %   0.09 %                          |  17.0 %             |  212.2 m   214.0 m  -0.82 %  (the size of the train)
+sim_c2   51.3    |  0.25 %   0.27 %            |  0.01 %   0.03 %                          |  17.1 %             |  212.1 m   214.0 m  -0.87 %  (the size of the train)
+sim_c3   51.3    |  0.24 %   0.24 %            |  0.00 %   0.07 %                          |  17.1 %             |  213.9 m   215.4 m  -0.71 %  (the size of the train)
+sim_c4   51.3    |  0.23 %   0.24 %            |  0.01 %   0.09 %                          |  17.1 %             |  215.0 m   216.3 m  -0.61 %  (the size of the train)
+sim_c5   51.3    |  0.24 %   0.25 %            |  0.00 %   0.04 %                          |  17.1 %             |  214.9 m   216.3 m  -0.65 %  (the size of the train)
+sim_c6   51.3    |  0.24 %   0.24 %            |  0.00 %   0.07 %                          |  17.1 %             |  213.9 m   215.4 m  -0.71 %  (the size of the train)
+sim_c7   35.0    |  0.24 %   0.24 %            |  0.00 %   0.05 %                          |  45.5 %             |  338.3 m   340.2 m  -0.56 %  (the size of the train)
+sim_c8   35.0    |  0.75 %   0.76 %            |  0.00 %   0.01 %                          |  45.8 %             |  339.1 m   342.3 m  -0.95 %  (the size of the train)
+sim_l1   51.3    |  0.22 %   0.25 %            |  0.03 %   0.44 %                          |  17.0 %             |  215.1 m   216.5 m  -0.65 %  (the size of the train)
+sim_l2   51.3    |  0.24 %   0.26 %            |  0.02 %   0.15 %                          |  17.1 %             |  208.8 m   211.2 m  -1.12 %  (the size of the train)
+sim_l3   51.3    |  0.23 %   0.25 %            |  0.02 %   0.20 %                          |  17.1 %             |  208.9 m   211.2 m  -1.07 %  (the size of the train)
+sim_l4   51.3    |  0.24 %   0.24 %            |  0.00 %   0.07 %                          |  17.1 %             |  213.9 m   215.4 m  -0.71 %  (the size of the train)
+sim_l5   51.3    |  0.24 %   0.24 %            |  0.00 %   0.07 %                          |  17.1 %             |  213.9 m   215.4 m  -0.71 %  (the size of the train)
+sim_l6   51.3    |  0.24 %   0.24 %            |  0.00 %   0.07 %                          |  17.1 %             |  213.9 m   215.4 m  -0.71 %  (the size of the train)
+14 clips: largest error with the true lens 0.76 %, with one known distance 0.44 %, of the farthest distance 1.12 %
+First number after a train is 30 px tall, s: sim_c1 +5.8, sim_c2 -0.4, sim_c3 -0.9, sim_c4 -2.9, sim_c5 +0.0, sim_c6 -5.1, sim_c7 -0.8, sim_c8 -0.8; slowest 5.8 s

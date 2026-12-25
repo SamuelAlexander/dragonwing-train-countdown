@@ -1,0 +1,24 @@
+#!/bin/bash
+# ./verify: the project's own pass/fail check.   ./verify --board also runs the app on the IQ-9075 (takes the board for about a minute).
+# The parts don't depend on each other, so they run side by side.
+set -u
+cd "$(dirname "$0")"; T=$(mktemp -d); PY=.venv/bin/python; names=()
+part() { local n=$1; shift; names+=("$n"); ( "$@" >"$T/$n.log" 2>&1; echo $? >"$T/$n.code" ) & }
+same_scores() {   # the saved detections still give the saved scores and figures, and the frozen forecast has not moved
+  shasum -a 256 -c results/frozen.sha256 || { echo "a frozen file changed"; return 1; }
+  $PY scripts/score_empty.py >/dev/null && $PY scripts/headline.py counting r3 >/dev/null && $PY scripts/headline.py short r3 >/dev/null && $PY scripts/headline.py new r2 >/dev/null && $PY scripts/app_headline.py >/dev/null || return 1
+  git diff --exit-code --stat -- results ':!results/claims.tsv'
+}
+part app $PY tests/test_app.py
+part sim_config $PY tests/test_sim_config.py
+part frames $PY tests/test_frames.py
+part results same_scores
+part claims check-claims .
+part prose check-prose --publish README.md
+part visuals check-visuals README.md
+part brand check-brand --strict images
+[ "${1:-}" = --board ] && part board scripts/board_check.sh
+wait; bad=0
+for n in "${names[@]}"; do c=$(cat "$T/$n.code"); if [ "$c" = 0 ]; then echo "ok    $n"; else bad=1; echo "FAIL  $n"; tail -15 "$T/$n.log" | sed 's/^/      /'; fi; done
+[ "${1:-}" = --board ] || echo "note: without --board the app was not run on the IQ-9075"
+rm -r "$T"; exit $bad

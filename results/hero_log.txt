@@ -1,0 +1,11 @@
+ 26.70 s  number  9  really  8.80 s to go
+ 27.57 s  number  8  really  7.93 s to go
+ 28.43 s  number  7  really  7.07 s to go
+ 29.30 s  number  6  really  6.20 s to go
+ 30.43 s  number  5  really  5.07 s to go
+ 31.60 s  number  4  really  3.90 s to go
+ 32.77 s  number  3  really  2.73 s to go
+ 33.90 s  number  2  really  1.60 s to go
+ 34.83 s  number  1  really  0.67 s to go
+ 35.70 s  number  0  really -0.20 s to go
+zero comes +0.20 s after the real arrival; worst forecast shown 0.67 s off

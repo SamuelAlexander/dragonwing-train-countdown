@@ -1,0 +1,19 @@
+{
+ "clip": "gimcheon",
+ "decoded": 2001,
+ "frames": 101,
+ "camera_frames_skipped": 0,
+ "registration": "steady",
+ "not_registered": 0,
+ "seconds": 5.34,
+ "start_s": 0.1,
+ "frames_per_s": 18.7,
+ "model_runs_per_s": 56.2,
+ "python_ms_mean": 10.5,
+ "python_ms_worst": 97.5,
+ "register_ms_mean": 42.2,
+ "delay_ms_median": null,
+ "delay_ms_worst": null,
+ "page": "off",
+ "error": null
+}

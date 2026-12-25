@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Train Countdown</title><link rel="icon" href="data:,">
+<style>
+/* Sam's brand tokens (studio brand/tokens.css, v4), only those this page uses */
+@font-face{font-family:Montserrat;src:url(/fonts/Montserrat-Medium.ttf);font-weight:500}
+@font-face{font-family:Montserrat;src:url(/fonts/Montserrat-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Montserrat;src:url(/fonts/Montserrat-Bold.ttf);font-weight:700}
+@font-face{font-family:Montserrat;src:url(/fonts/Montserrat-ExtraBold.ttf);font-weight:800}
+:root{--ink:#0D1715;--petrol:#172825;--petrol-lit:#1D332E;--line:#314A45;--haze:#6F908A;--text:#F2F4EE;--text-2:#ACBEB9;--accent:#EC8A46;--alert:#F0343A;--alert-fill:#B21820;--warn:#FACA34;--zone:#54DCE8}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;color:var(--text);font:500 17px/1.45 Montserrat,"Helvetica Neue",Arial,sans-serif;background:radial-gradient(ellipse 26% 34% at 100% 100%,rgba(184,88,44,.55),transparent 72%),radial-gradient(ellipse 36% 56% at 98% 0%,rgba(34,74,68,.85),transparent 70%),linear-gradient(160deg,#0D1715 0%,#172825 55%,#1D332E 100%) fixed;display:flex;flex-direction:column;min-height:100vh}
+header{display:flex;align-items:center;gap:28px;padding:16px 28px 10px}h1{font-size:22px;font-weight:800;margin:0}nav{display:flex;gap:6px}
+button{font:600 16px Montserrat,sans-serif;color:var(--text);background:none;border:2px solid var(--line);padding:8px 16px;cursor:pointer}button:hover{border-color:var(--haze)}button[aria-selected=true],button.on{background:var(--petrol-lit);border-color:var(--text)}button.main{background:var(--text);color:var(--petrol);border-color:var(--text);font-weight:700}
+#where{margin-left:auto;color:var(--text-2);font-size:15px;text-align:right}
+main{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:28px;padding:8px 28px 12px;align-items:start}main[hidden]{display:none}
+.pic{position:relative;background:var(--ink);line-height:0}.pic canvas{width:100%;display:block}.tag{position:absolute;left:12px;bottom:10px;color:rgba(255,255,255,.6);font:600 max(10px,1.5vmin)/1 Montserrat,sans-serif;text-shadow:0 0 3px rgba(0,0,0,.7)}
+h2{font-size:17px;font-weight:700;margin:22px 0 6px}p{margin:0 0 8px}.dim{color:var(--text-2)}small{font-size:14.5px}
+#big{font-weight:800;font-size:250px;line-height:.92;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:lining-nums tabular-nums;min-height:230px;display:flex;align-items:flex-end}#big.word{font-size:58px;letter-spacing:-.01em;line-height:1.02;color:var(--text)}
+#unit{font-size:27px;font-weight:700;margin-top:8px}#early{font-size:20px;font-weight:600;color:var(--text-2);min-height:30px}
+#people{margin-top:18px;padding:12px 14px;border:2px solid var(--line);font-weight:600;font-size:19px}#people.alert{background:var(--alert-fill);border-color:var(--alert);font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:16px}th{font-weight:600;color:var(--text-2);text-align:left;padding:4px 14px 4px 0;font-size:14.5px}td{padding:6px 14px 6px 0;border-top:2px solid var(--line);font-variant-numeric:tabular-nums}
+.wide{padding:0 28px 18px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:28px}.wide[hidden]{display:none}
+label{display:block;font-weight:600;margin:10px 0 3px;font-size:15px}input{font:600 17px Montserrat,sans-serif;color:var(--text);background:var(--ink);border:2px solid var(--line);padding:8px 10px;width:100%}input:focus,button:focus-visible{outline:2px solid var(--text);outline-offset:1px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.steps button{text-align:left;padding:9px 11px;font-size:15px}
+#msg,#sitemsg{min-height:24px;font-weight:600}.bad{color:var(--warn)}
+footer{margin-top:auto;padding:12px 28px 16px;border-top:2px solid var(--line);font-size:15.5px;font-weight:600;display:flex;gap:24px;justify-content:space-between}footer span:last-child{color:var(--text-2);font-weight:500}
+@media(max-width:1000px){main,.wide{grid-template-columns:minmax(0,1fr);gap:14px;padding:8px 14px}#big{font-size:190px;min-height:170px}#big.word{min-height:0;margin-top:10px}header{flex-wrap:wrap;padding:12px 14px;gap:12px}footer{flex-direction:column;gap:4px;padding:12px 14px}}
+</style></head><body>
+<header><h1>Train Countdown</h1><nav role="tablist"><button id="t-live" role="tab">Live</button><button id="t-setup" role="tab">Setup</button></nav><div id="where"></div></header>
+
+<main id="live">
+ <div class="pic"><canvas id="view" width="1920" height="1080"></canvas><div class="tag" id="simtag" hidden>Simulated</div></div>
+ <section aria-live="off"><div id="big" class="word">Connecting</div><div id="unit"></div><div id="early"></div><div id="people" hidden></div>
+ <h2>What this camera position could give</h2><div id="site"></div></section>
+</main>
+<div class="wide" id="live2"><div><h2>Last trains</h2><table><thead><tr><th>Train</th><th>Warning</th><th>Said at 10 s</th><th>Said at 5 s</th><th>People at arrival</th><th></th></tr></thead><tbody id="log"></tbody></table></div><div></div></div>
+
+<main id="setup" hidden>
+ <div><div class="pic"><canvas id="mark" width="1920" height="1080" style="cursor:crosshair;touch-action:none"></canvas></div><p class="dim" style="margin-top:8px"><small>Scroll to zoom in, drag to move. Zoom in on the far end: a pixel there is many meters of track.</small></p></div>
+ <section>
+  <p>Click up each rail, from near to far, on the inner edge of its head. Then click the arrival line.</p>
+  <div class="steps"><button data-s="rail_left">1. Left rail <span></span></button><button data-s="rail_right">2. Right rail <span></span></button><button data-s="line_y">3. Arrival line <span></span></button><button data-s="vp">4. Far point <span></span></button></div>
+  <p class="dim"><small>The far point is where a train first shows. It is guessed from the rails; click to correct it, above all on a bend.</small></p>
+  <div class="two"><button id="undo">Undo last click</button><button id="clear">Start over</button></div>
+  <div class="two"><div><label for="gauge">Track gauge, m</label><input id="gauge" value="1.435" inputmode="decimal"></div><div id="tbox"><label for="at">Time in the clip, s</label><input id="at" value="0" inputmode="decimal"></div></div>
+  <label for="name">Name of this camera</label><div class="two" style="grid-template-columns:1fr auto"><input id="name" placeholder="platform-2" autocomplete="off"><button class="main" id="save">Save and start</button></div><p id="msg" style="margin-top:8px"></p>
+  <h2>Site check</h2><p class="dim"><small>How many seconds of warning could this position give, on paper? It needs the size of things in the picture: the lens angle, or a distance you know.</small></p>
+  <div class="two"><div><label for="speed">Line speed, km/h</label><input id="speed" inputmode="decimal"></div><div><label for="need">Your rule, seconds</label><input id="need" inputmode="decimal"></div></div>
+  <label for="hfov">Lens angle across the picture, degrees</label><input id="hfov" inputmode="decimal"><p class="dim"><small>In the camera's data sheet as horizontal field of view (HFOV). For a zoom lens, take the angle it is set to.</small></p>
+  <p style="font-weight:600;margin-top:10px">Or a known distance</p><div class="two"><button id="pick">Click the point</button><div><input id="known_m" inputmode="decimal" placeholder="meters to the line" aria-label="Meters from that point to the arrival line"></div></div><p class="dim"><small>For example a signal or a mast beside the track: click the rail next to it, then enter the meters from there to the arrival line, along the track.</small></p>
+  <button class="main" id="check">Check</button><p id="sitemsg" style="margin-top:8px"></p>
+ </section>
+</main>
+<footer><span>An experiment: nobody should rely on it near a track. It does not replace a lookout or a signal, and is not certified.</span><span id="credit"></span></footer>
+<script src="/app.js"></script></body></html>

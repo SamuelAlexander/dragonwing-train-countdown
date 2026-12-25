@@ -1,0 +1,11 @@
+clip	scored	lead_s	first_number_s	false_numbers	err_15	height_15	err_10	early_10	height_10	err_5	early_5	height_5	early_too_late
+gimcheon	yes	4.78	1.78	0									4 of 5
+jp48589	yes	4.69	2.35	0									1 of 8
+red15524	yes	8.2	5.2	0						1.77	-0.44	172.3	5 of 15
+uk218495	yes	8.4	5.4	0						0.28	-1.1	92.8	4 of 16
+scored: 4 clips | median error at 15/10/5 s inf/inf/inf | number at 10 s 0 | earliest holds at 10 s 0 | lead 15 s or more 0 | clips with false numbers 0
+all in the list: 4 clips | median error at 15/10/5 s inf/inf/inf | number at 10 s 0 | earliest holds at 10 s 0 | lead 15 s or more 0 | clips with false numbers 0
+group short, 4 clips, judged 5 s before arrival - fewer than six, too few to say how often it holds
+A median error inf s, mark 2.0: MISSED
+B earliest time holds on 2 of 4, mark 4: MISSED
+C clips with false numbers 0, mark 0: met

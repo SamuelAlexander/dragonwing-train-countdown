@@ -1,0 +1,14 @@
+sim_c1         5.0 m up,   0.0 m to the side (slope +0.00), rails meet at row 400: inside the rule
+sim_c2         5.0 m up,   4.0 m to the side (slope +0.80), rails meet at row 400: inside the rule
+sim_c3         6.5 m up,   2.0 m to the side (slope +0.31), rails meet at row 400: inside the rule
+sim_c4         8.0 m up,   6.0 m to the side (slope +0.75), rails meet at row 400: inside the rule
+sim_c5         8.0 m up,   0.0 m to the side (slope +0.00), rails meet at row 400: inside the rule
+sim_c6         6.5 m up,   6.0 m to the side (slope +0.92), rails meet at row 400: inside the rule
+sim_c7         5.0 m up,   3.0 m to the side (slope +0.60), rails meet at row 327: inside the rule
+sim_c8         8.1 m up,   3.0 m to the side (slope +0.37), rails meet at row 166: inside the rule
+sim_l1         2.0 m up,   2.5 m to the side (slope +1.25), rails meet at row 400: outside the rule
+sim_l2         3.5 m up,   2.0 m to the side (slope +0.57), rails meet at row 400: outside the rule
+sim_l3         3.5 m up,   6.0 m to the side (slope +1.71), rails meet at row 400: outside the rule
+sim_l4         6.5 m up,   2.0 m to the side (slope +0.31), rails meet at row 400: inside the rule
+sim_l5         6.5 m up,   2.0 m to the side (slope +0.31), rails meet at row 400: inside the rule
+sim_l6         6.5 m up,   2.0 m to the side (slope +0.31), rails meet at row 400: inside the rule

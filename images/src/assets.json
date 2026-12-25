@@ -1,0 +1,4 @@
+{"seed": 5, "assets": [
+ {"kind": "bars", "out": "images/speed.png", "rows": [["Fast mode", 106.2, true], ["Without it", 75.3, false], ["USB camera", 14.6, false]], "number": "@results/app/headline.json#clip_page_off", "says": ["the whole app", "on a 1080p clip"], "caption": "Every frame is searched three times. The forecast takes three a second. The camera was asked for 15.", "foot": ["IQ-9075, IMSDK 2.1, YOLOX 8-bit on the NPU, 25 Dec 2026"], "unit": "frames/s", "fmt": "{:.1f}"},
+ {"kind": "mark", "src": "media/app/arrived_page.png", "out": "images/arrived.png", "margin": 28},
+ {"kind": "mark", "src": "media/app/site_check_page.png", "out": "images/site-check.png", "margin": 28}]}

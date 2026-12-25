@@ -1,0 +1,15 @@
+clip,file,source,credit_and_license,visible_by_s,arrival_s,approach_s,group,meets_gate1,height_m,side_m,speed_kmh,speed_end_kmh,train_height_m,train_width_m,box_15s_px,box_10s_px,box_5s_px
+sim_c1,s1_C1.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,5.0,0.0,40,40,3.7,2.8,42.1,59.4,99.8
+sim_c2,s1_C2.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,5.0,4.0,50,50,3.95,3.0,36.5,52.0,89.6
+sim_c3,s1_C3.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,6.5,2.0,60,60,4.15,3.1,36.0,52.8,95.9
+sim_c4,s1_C4.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,8.0,6.0,70,70,3.7,2.8,28.5,42.9,82.2
+sim_c5,s1_C5.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,8.0,0.0,80,80,3.95,3.0,27.0,40.8,79.1
+sim_c6,s1_C6.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,6.5,6.0,80,80,4.15,3.1,27.1,40.3,75.7
+sim_c7,s1_C7.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,counting,yes,5.0,3.0,100,100,3.7,2.8,27.5,40.3,75.0
+sim_c8,s1_C8.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",1.3333,20.0,18.67,counting,yes,8.0,3.0,120,120,4.15,3.1,29.1,45.2,90.7
+sim_l1,s1_L1.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,limits,no: limits set,2.0,2.5,60,60,3.95,3.0,29.3,41.6,71.5
+sim_l2,s1_L2.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,limits,no: limits set,3.5,2.0,60,60,3.7,2.8,27.6,39.1,67.3
+sim_l3,s1_L3.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,limits,no: limits set,3.5,6.0,60,60,4.15,3.1,30.8,43.7,75.1
+sim_l4,s1_L4.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",6.0,20.0,14.0,limits,no: limits set,6.5,2.0,160,160,3.95,3.0,0,19.0,37.6
+sim_l5,s1_L5.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,23.695,23.7,limits,no: limits set,6.5,2.0,60,28,3.7,2.8,40.9,64.9,122.4
+sim_l6,s1_L6.mp4,"SYNTHETIC, drawn in Blender for this project","SYNTHETIC, rendered by us",0.0,20.0,20.0,limits,no: limits set,6.5,2.0,40,63,3.95,3.0,37.5,52.4,91.3

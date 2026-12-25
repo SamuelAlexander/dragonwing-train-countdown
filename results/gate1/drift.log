@@ -1,0 +1,10 @@
+keynsham   12 frames, lost 0, inliers min 153, resid max 1.83 px, max drift % of width: centre 13.03 vp 12.17 line 16.88, scale 0.999..1.258
+2es5       12 frames, lost 0, inliers min 447, resid max 1.59 px, max drift % of width: centre 0.55 vp 0.56 line 0.56, scale 1.000..1.001
+basni      12 frames, lost 2, inliers min 3, resid max inf px, max drift % of width: centre 4.73 vp 4.85 line 4.54, scale 0.983..1.007
+srt4414    12 frames, lost 0, inliers min 309, resid max 1.49 px, max drift % of width: centre 15.76 vp 15.86 line 16.65, scale 0.963..1.017
+cn         12 frames, lost 0, inliers min 225, resid max 1.97 px, max drift % of width: centre 11.70 vp 11.83 line 12.44, scale 1.000..1.061
+nyc        12 frames, lost 0, inliers min 1094, resid max 1.60 px, max drift % of width: centre 2.31 vp 2.30 line 2.29, scale 1.000..1.001
+te0213     12 frames, lost 0, inliers min 34, resid max 1.59 px, max drift % of width: centre 1.96 vp 1.99 line 1.94, scale 0.993..1.003
+te0244     12 frames, lost 3, inliers min 3, resid max inf px, max drift % of width: centre 2.05 vp 2.18 line 1.87, scale 0.056..1.005
+steam      12 frames, lost 0, inliers min 362, resid max 0.06 px, max drift % of width: centre 0.00 vp 0.01 line 0.01, scale 1.000..1.000
+zavodskaya 12 frames, lost 0, inliers min 100, resid max 1.97 px, max drift % of width: centre 16.45 vp 12.32 line 15.93, scale 0.695..1.194

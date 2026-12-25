@@ -1,0 +1,17 @@
+USB camera (MX Brio) at 1920x1080, whole app, governor schedutil, 2026-12-24T17:53:15Z. No railway in view: this shows that the camera path runs, nothing about trains. No picture was kept.
+no config yet: {"name": null, "camera": true, "source": "video0", "size": [1920, 1080], "run": 1, "error": null, "site": null, "configs
+state: {}
+still: HTTP 200, 33267 bytes
+1x1,
+1920x1080,
+save as sim_c1: {"error": "There is a sim_c1 already that was not made on this page. Take another name."}
+save, swapped rails: {"error": "These rails can't be used. Check that left and right are not swapped, and that the gap between them widens toward the camera."}
+save: {"saved": "configs/camtest.json"}
+20 s of page: 257 pictures
+{"state": "none", "likely": null, "early": null, "t": 18.933, "box": null, "score": null, "people": 0, "people_boxes": [], "trains": [], "run": 2}
+
+RUN {"clip": "camtest", "decoded": 4, "frames": 4, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 0.09, "start_s": 1.25, "frames_per_s": 35.1, "model_runs_per_s": 105.3, "python_ms_mean": 0, "python_ms_worst": 0.0, "register_ms_mean": 0, "delay_ms_median": 37, "delay_ms_worst": 122, "page": "on, 0 open", "error": null}
+RUN {"clip": "camtest", "decoded": 269, "frames": 261, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 17.76, "start_s": 1.36, "frames_per_s": 14.6, "model_runs_per_s": 43.9, "python_ms_mean": 0.2, "python_ms_worst": 0.4, "register_ms_mean": 0, "delay_ms_median": 24, "delay_ms_worst": 234, "page": "on, 0 open", "error": null}
+again with --steady
+RUN {"clip": "camtest", "decoded": 156, "frames": 64, "camera_frames_skipped": 0, "registration": "steady", "not_registered": 64, "seconds": 10.26, "start_s": 1.42, "frames_per_s": 6.1, "model_runs_per_s": 18.4, "python_ms_mean": 0, "python_ms_worst": 0.0, "register_ms_mean": 4.4, "delay_ms_median": null, "delay_ms_worst": null, "page": "on, 0 open", "error": null}
+0

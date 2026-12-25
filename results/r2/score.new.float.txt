@@ -1,0 +1,14 @@
+clip	scored	lead_s	first_number_s	false_numbers	err_15	err_10	early_10	err_5	early_too_late
+chs2t1009	yes	4.75	2.75	0					0 of 6
+tep70	yes	20.53	10.2	0		-4.28	-5.4	-1.38	1 of 29
+ep1m674	yes	4.22	1.88	0					0 of 3
+chs200	yes	15.32	4.98	0				-1.92	0 of 13
+r82_0615	yes	23.33	11.67	0		2.33	-5.47	2.38	4 of 35
+ep1_214	yes	6.77	2.1	0					3 of 7
+chs8_073	yes	11.2	3.53	0					3 of 11
+eu45	yes	15.8	11.47	0		4.36	-4.91	2.36	5 of 35
+amtrak51	yes	3.23	1.23	0					1 of 3
+cn3957	yes	17.95	13.28	0		0.1	-2.64	-0.4	2 of 40
+UNCHECKED: the arriving train's trails were not confirmed by eye
+scored: 10 clips | median error at 15/10/5 s inf/inf/inf | number at 10 s 4 | earliest holds at 10 s 4 | lead 15 s or more 5 | clips with false numbers 0
+all in the list: 10 clips | median error at 15/10/5 s inf/inf/inf | number at 10 s 4 | earliest holds at 10 s 4 | lead 15 s or more 5 | clips with false numbers 0

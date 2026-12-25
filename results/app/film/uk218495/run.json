@@ -1,0 +1,19 @@
+{
+ "clip": "uk218495",
+ "decoded": 356,
+ "frames": 72,
+ "camera_frames_skipped": 0,
+ "registration": "steady",
+ "not_registered": 0,
+ "seconds": 4.31,
+ "start_s": 0.09,
+ "frames_per_s": 16.5,
+ "model_runs_per_s": 49.4,
+ "python_ms_mean": 3.8,
+ "python_ms_worst": 17.7,
+ "register_ms_mean": 55.8,
+ "delay_ms_median": null,
+ "delay_ms_worst": null,
+ "page": "off",
+ "error": null
+}

@@ -1,0 +1,19 @@
+{
+ "clip": "sim_c5",
+ "decoded": 66,
+ "frames": 66,
+ "camera_frames_skipped": 0,
+ "registration": "fixed camera",
+ "not_registered": 0,
+ "seconds": 4.18,
+ "start_s": 0.24,
+ "frames_per_s": 15.5,
+ "model_runs_per_s": 46.6,
+ "python_ms_mean": 59.8,
+ "python_ms_worst": 114.5,
+ "register_ms_mean": 0,
+ "delay_ms_median": null,
+ "delay_ms_worst": null,
+ "page": "off",
+ "error": null
+}

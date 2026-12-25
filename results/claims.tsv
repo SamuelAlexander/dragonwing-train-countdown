@@ -1,0 +1,67 @@
+id	claim	kind	source	match	how
+# measured rows cite a file a program wrote (csv, json, log); a hand-made table is for the README, not a source. check-claims --help
+offmax	0.7 s	measured	results/hero_log.txt	worst forecast shown 0.67 s	scripts/hero.py log
+byeye	34.9 s	config	scripts/hero.py	(34.9, 613)	first moment the train's position is read by eye
+a10	1 of 10	measured	results/r2/headline.new.w8a8.json	"within_2_s_at_10_s": "1 of 10"	scripts/headline.py new
+mark2	2 s	config	results/r2/marks.md	2.0 s or less	mark A
+at10	10 s	config	results/r2/marks.md	at 10 s before arrival	mark A
+sim10	7 of 8	measured	results/r3/headline.counting.w8a8.json	"within_2_s_at_10_s": "7 of 8"	scripts/headline.py counting r3
+real5	2 of 4	measured	results/r3/headline.short.w8a8.json	"within_2_s_at_5_s": "2 of 4"	scripts/headline.py short r3
+realfalse	0 of 4	measured	results/r3/headline.short.w8a8.json	"clips_with_false_numbers": "0 of 4"	scripts/headline.py short r3
+late	14 of 44	measured	results/r3/headline.short.w8a8.json	"earliest_too_late": "14 of 44"	scripts/headline.py short r3
+rule5	5 m	config	results/r3/marks.md	5 m or more above the rails	the camera rule
+at5	5 s	config	results/r3/marks.md	Judged 5 s before arrival	short group
+out2	4.5 s	measured	results/r3/score.limits.w8a8.csv	sim_l1,no,20.0,11.33,0,,35.3,4.55	error at 10 s, 4.546 before rounding
+brake	1.9 s	measured	results/r3/score.limits.w8a8.csv	-1.85	sim_l5 error at 10 s
+speedup	2.9 s	measured	results/r3/score.limits.w8a8.csv	2.94	sim_l6 error at 10 s
+fast	3 s	measured	results/r3/score.limits.w8a8.csv	sim_l4,no,7.0,3.0	first number, sim_l4
+low	2 m	config	results/r3/footage_sim.csv	2.0,2.5,60	sim_l1 camera height
+short18	1.8 seconds	measured	results/r3/score.short.w8a8.csv	gimcheon,yes,4.78,1.78	first_number_s, gimcheon
+first54	5.4 s	measured	results/r3/score.short.w8a8.csv	uk218495,yes,8.4,5.4	first_number_s, uk218495
+off03	0.3 s	measured	results/r3/score.short.w8a8.csv	0.28	err_5, uk218495
+emptymin	7.6 minutes	measured	results/empty/score.w8a8.json	"minutes": "7.6 min"	scripts/score_empty.py
+emptyup	0.4	measured	results/empty/score.w8a8.json	"up_to_per_minute": 0.4	scripts/score_empty.py
+emptyviews	11 camera	measured	results/empty/score.w8a8.json	"views": 11	scripts/score_empty.py
+conf	95 %	config	results/empty/marks.md	95 %	the confidence of the upper limit
+plain	1.3 minutes	measured	results/empty/score.w8a8.json	"minutes": "1.3 min"	kind "empty"
+appoff	106.2 frames	measured	results/app/speed.txt	"frames_per_s": 106.2	scripts/app_headline.py from results/app/speed.txt
+appask	15 frames	config	app/server.py	default 15	--fps
+boxes	98.3 %	measured	results/app/headline.json	"boxes_matched": "98.3 %"	tests/app_boxes.py
+site191	19.1 s	measured	results/app/headline.json	"shows_a_train_for": "19.1 s"	app/site_check.py on sim_c2, 40 km/h, lens 51.3 degrees
+site20	20 s	config	scripts/app_headline.py	(1920, 1080), 40, 20, 51.3	the rule typed in for the example
+gauge	1.435 m	config	app/page/index.html	value="1.435"	standard gauge, the page's default
+disk	5 GB	estimate	-	-	the container image is 4 GB on disk (docker images), plus model and clip
+hour	1 hour	estimate	-	-	not timed yet
+herolate	0.2 s	measured	results/hero_log.txt	zero comes +0.20 s	scripts/hero.py log
+seen8	8 s	measured	results/r3/footage_real.csv	8.02,8.0,short	approach_s, jp48589
+seen94	9.4 s	measured	results/r3/footage_real.csv	9.45,9.4,short	approach_s, gimcheon
+outside	0.08 s	measured	results/r3/score.outside.w8a8.csv	uk341394,yes,13.6,7.93,0,,,,,37.5,0.08	error at 5 s; first number at 7.93 s, so none at 10 s
+early10	3 of 10	measured	results/r2/headline.new.w8a8.json	"earliest_held_at_10_s": "3 of 10"	scripts/headline.py new
+lead	5 of 10	measured	results/r2/headline.new.w8a8.json	"detected_15_s_ahead": "5 of 10"	scripts/headline.py new
+lead15	15 s	config	results/r2/marks.md	15 s or more before arrival	mark D
+nofalse	0 of 10	measured	results/r2/headline.new.w8a8.json	"clips_with_false_numbers": "0 of 10"	scripts/headline.py new
+px30	30 pixels	config	results/r3/marks.md	30 px or higher	counting set; also LIMIT_PX in app/site_check.py
+side1	0.5 s	measured	results/r3/score.limits.w8a8.csv	sim_l2,no,20.0,12.67,0,,26.5,0.5	error at 10 s, sim_l2
+side2	0.85 s	measured	results/r3/score.limits.w8a8.csv	sim_l3,no,20.0,14.67,0,,30.9,0.85	error at 10 s, sim_l3
+high	3.7 m	config	app/page/app.js	3.7 m high	the train height the site check assumes
+site112	1.12 %	measured	results/app/headline.json	"site_check_farthest": "1.12 %"	app/site_check.py --against-truth
+fdreal	0.09 s	measured	results/app/headline.json	"median": "0.09 s"	tests/app_forecast.py, 4 real clips
+fdsim	0.17 s	measured	results/app/headline.json	"median": "0.17 s"	tests/app_forecast.py, 8 simulated clips
+fmreal	0.47 s	measured	results/app/headline.json	"largest": "0.47 s"	tests/app_forecast.py, 4 real clips
+fmsim	2.50 s	measured	results/app/headline.json	"largest": "2.50 s"	tests/app_forecast.py, 8 simulated clips
+clip33	33 s	measured	results/app/runs/gimcheon/boxes.csv	33.333	length of the speed clip, 2001 frames at 60 a second
+six	6 frames	config	app/server.py	with --steady 6	--fps
+late10	16 of 176	measured	results/r2/headline.new.w8a8.json	"earliest_too_late": "16 of 176"	scripts/headline.py new
+med5	2.8 s	measured	results/r2/score.new.w8a8.txt	inf/inf/2.82	scripts/score.py --name new
+dusk	1.8 s	measured	results/r2/score.seen.w8a8.csv	2es5,yes,1.77	lead_s, 2es5; also first_number_s of gimcheon, 1.78
+med10	0.58 s	measured	results/r3/score.counting.w8a8.txt	0.58	scripts/score.py --group counting
+later6	6 s	config	app/site_check.py	LATER_S = 6.0	taken off in the site check
+later58	5.8 s	measured	results/app/headline.json	"number_after_slowest": "5.8 s"	app/site_check.py delays()
+num24	2.4 s	measured	results/r3/score.short.w8a8.csv	jp48589,yes,4.69,2.35	first_number_s, jp48589
+fps30	30 frames	config	app/source.py	framerate=30/1	the camera mode the app asks for
+early3a	0.5 s	measured	results/r2/score.new.w8a8.csv	cn3957,yes,17.95,12.95,0,,0.46	error at 10 s, cn3957
+early3b	4.2 s	measured	results/r2/score.new.w8a8.csv	-4.18	error at 10 s, tep70
+early3c	5.3 s	measured	results/r2/score.new.w8a8.csv	5.31	error at 10 s, eu45
+low35	3.5 m	config	results/r3/camera_sim.txt	sim_l2         3.5 m up	camera height, sim_l2 and sim_l3
+side6	6 m	config	results/r3/camera_sim.txt	sim_l3         3.5 m up,   6.0 m	to the side, sim_l3
+steady64	64 frames	measured	results/app/camera.txt	"not_registered": 64	app/server.py --steady on the USB camera

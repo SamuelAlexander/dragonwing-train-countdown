@@ -1,0 +1,103 @@
+{
+ "file": "basni.webm",
+ "source": "https://commons.wikimedia.org/wiki/File:12479_Suryanagari_Express_(from_Jodhpur_to_Bandra)_passing_Basni_railway_station,_-12_July_2022.webm",
+ "credit": "My Family by Vijay Singh Choudhary, CC BY 3.0",
+ "setup_t": 2,
+ "gauge_m": 1.676,
+ "line_y": 700,
+ "rail_left": [
+  [
+   0,
+   731
+  ],
+  [
+   80,
+   719
+  ],
+  [
+   160,
+   706.5
+  ],
+  [
+   440,
+   663.5
+  ],
+  [
+   500,
+   654.5
+  ],
+  [
+   560,
+   645.5
+  ],
+  [
+   860,
+   599
+  ],
+  [
+   900,
+   593.5
+  ],
+  [
+   940,
+   586.5
+  ],
+  [
+   1120,
+   556
+  ]
+ ],
+ "rail_right": [
+  [
+   0,
+   771
+  ],
+  [
+   80,
+   756.5
+  ],
+  [
+   160,
+   742.5
+  ],
+  [
+   440,
+   692
+  ],
+  [
+   500,
+   681
+  ],
+  [
+   560,
+   671
+  ],
+  [
+   860,
+   615
+  ],
+  [
+   900,
+   608.5
+  ],
+  [
+   940,
+   601.5
+  ],
+  [
+   1120,
+   567
+  ],
+  [
+   1160,
+   561
+  ]
+ ],
+ "rail_look": "dark",
+ "snapped": false,
+ "vp": [
+  1390,
+  505
+ ],
+ "arrival_t": 17.25
+}

@@ -1,0 +1,5 @@
+cn             8.0 m up,   3.5 m to the side (slope +0.43), rails meet at row 242: inside the rule
+cn3957         8.7 m up,   7.1 m to the side (slope +0.82), rails meet at row 56: inside the rule
+te0213         9.1 m up,  36.6 m to the side (slope -4.04), rails meet at row 287: outside the rule
+ep1m674        3.8 m up,  12.1 m to the side (slope -3.15), rails meet at row 488: outside the rule
+nyc            2.5 m up,   1.2 m to the side (slope +0.47), rails meet at row 611: outside the rule

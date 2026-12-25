@@ -1,0 +1,21 @@
+clip	kind	view	seconds	frames	inside_rule	frames_with_a_box_on_the_track	false_numbers	false_alarms	at_s
+e341390	elsewhere	bridge A	21.5	65	yes	15	0	0	
+e341391	leaving	bridge A	17.5	53	yes	30	0	0	
+e341392	elsewhere	bridge A looking right	24.5	74	yes	8	0	0	
+e341393	leaving	bridge B	45.5	137	yes	57	0	0	
+e341396	leaving	bridge B	36.5	110	yes	49	0	0	
+e218494	leaving	bridge C	12.5	38	yes	34	0	0	
+e221838	leaving	bridge C	32.5	98	no	36	0	0	
+e380959	leaving	bridge D	78.5	236	yes	96	0	0	
+e9322	leaving	bridge E	11.5	35	yes	28	0	0	
+e255747	elsewhere	bridge F	12.5	38	yes	35	0	0	
+e59447fa1	empty	hillside	46.0	138	no	0	0	0	
+e77946	elsewhere	platform 1	29.5	89	no	14	0	0	
+e121375	empty	platform 2	33.5	101	no	0	0	0	
+ec23cbae2	elsewhere	platform 4	52.0	156	no	0	0	0	
+all: 14 stretches, 11 views, 7.6 min, false alarms 0 on 0 of 14, can't rule out up to 0.40 a minute (95 %)
+empty: 2 stretches, 2 views, 1.3 min, false alarms 0 on 0 of 2, can't rule out up to 2.26 a minute (95 %)
+elsewhere: 5 stretches, 5 views, 2.3 min, false alarms 0 on 0 of 5, can't rule out up to 1.29 a minute (95 %)
+leaving: 7 stretches, 5 views, 3.9 min, false alarms 0 on 0 of 7, can't rule out up to 0.77 a minute (95 %)
+inside the camera rule: 9 stretches, 7 views, 4.3 min, false alarms 0 on 0 of 9, can't rule out up to 0.69 a minute (95 %)
+mark (no false number, 5 minutes and 8 views or more): met

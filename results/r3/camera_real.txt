@@ -1,0 +1,5 @@
+gimcheon      10.3 m up,   0.4 m to the side (slope -0.04), rails meet at row 413: inside the rule
+jp48589        8.4 m up,   2.9 m to the side (slope +0.35), rails meet at row 200: inside the rule
+red15524      12.9 m up,   1.2 m to the side (slope -0.09), rails meet at row 276: inside the rule
+uk218495       7.1 m up,   3.9 m to the side (slope +0.55), rails meet at row 219: inside the rule
+uk341394       6.9 m up,   8.6 m to the side (slope +1.26), rails meet at row 391: outside the rule

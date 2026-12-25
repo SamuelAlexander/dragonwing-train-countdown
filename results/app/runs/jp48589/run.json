@@ -1,0 +1,19 @@
+{
+ "clip": "jp48589",
+ "decoded": 848,
+ "frames": 85,
+ "camera_frames_skipped": 0,
+ "registration": "steady",
+ "not_registered": 0,
+ "seconds": 4.31,
+ "start_s": 0.1,
+ "frames_per_s": 19.5,
+ "model_runs_per_s": 58.5,
+ "python_ms_mean": 5.4,
+ "python_ms_worst": 48.4,
+ "register_ms_mean": 45.1,
+ "delay_ms_median": null,
+ "delay_ms_worst": null,
+ "page": "off",
+ "error": null
+}

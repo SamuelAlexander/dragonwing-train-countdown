@@ -1,0 +1,2 @@
+offload: timeout 30m (the default: no past runs; command `dragonwing-train-countdown: scripts/drift.py keynsham steam`)
+offload: waiting for a Mac slot (2 offload jobs already run here, memory 44 % free)

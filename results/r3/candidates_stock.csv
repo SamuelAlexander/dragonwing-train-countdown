@@ -1,0 +1,22 @@
+source,id,verdict,reason
+Pixabay,341394,outside,"fixed, from a bridge, about 21 s of approach; slope 1.24, so 9 m to the side at 7 m up"
+Pixabay,4106,refused,"from above, but zooms out during the approach"
+Pixabay,218495,short,about 9 s of approach
+Pixabay,7503,short,"station from above, about 11 s"
+Pixabay,48589,short,"station from above, about 9 s"
+Pixabay,218494,refused,train goes away
+Pixabay,221838,refused,train goes away
+Pixabay,341391,refused,train goes away
+Pixabay,341393,refused,train goes away
+Pixabay,145613,refused,train does not reach a line; dusk
+Pexels,38035728,refused,"inside the camera rule, but the camera drifts 5% of the width and registration does not hold (configs/melb38.json)"
+Pexels,15524997,short,"about 9 s, vertical"
+Pexels,27407765,refused,trains go away
+Pexels,39077666,refused,"sideways view, bends"
+Pexels,20384535,refused,"camera moves, train seen from its tail"
+Pexels,10677882,refused,time-lapse
+Pexels,15211568,refused,no train
+Pexels,17730029,refused,drone
+Pexels,41567939,refused,track height
+Pexels,14132248,refused,from a train
+Pexels,28282252,refused,drone

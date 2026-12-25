@@ -1,0 +1,8 @@
+{
+ "clips": 8,
+ "within_2_s_at_10_s": "7 of 8",
+ "detected_15_s_ahead": "7 of 8",
+ "clips_with_false_numbers": "0 of 8",
+ "earliest_held_at_10_s": "7 of 8",
+ "earliest_too_late": "33 of 312"
+}

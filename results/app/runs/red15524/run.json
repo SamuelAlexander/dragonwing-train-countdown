@@ -1,0 +1,19 @@
+{
+ "clip": "red15524",
+ "decoded": 681,
+ "frames": 69,
+ "camera_frames_skipped": 0,
+ "registration": "steady",
+ "not_registered": 0,
+ "seconds": 5.33,
+ "start_s": 0.11,
+ "frames_per_s": 12.8,
+ "model_runs_per_s": 38.3,
+ "python_ms_mean": 28.7,
+ "python_ms_worst": 75.3,
+ "register_ms_mean": 48.4,
+ "delay_ms_median": null,
+ "delay_ms_worst": null,
+ "page": "off",
+ "error": null
+}

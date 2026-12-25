@@ -1,0 +1,6 @@
+# the orange door of the train in the footage
+images/real-works.gif  rule:copper-fill  # the orange door of the train in the footage
+# parts of the diagram, never shown on their own
+images/src/assets/
+# the leading bar of a chart
+images/speed.png  rule:copper-fill  # the leading bar, as the brand rules allow

@@ -1,0 +1,13 @@
+clip	scored	lead_s	first_number_s	false_numbers	err_15	err_10	early_10	err_5	early_too_late
+cn	yes	19.7	12.37	0		0.2	-3.42	0.58	4 of 38
+2es5	yes	0.0		0					0 of 0
+srt4414	yes	51.5	15.55	0	10.26	3.5	-5.11	0.53	2 of 47
+te0244	yes	23.0	11.63	0		-1.01	-4.65	1.48	6 of 35
+te0213	yes	27.4	13.45	0		-2.28	-4.55	-0.67	1 of 41
+keynsham	no	33.5	11.88	0		1.14	-3.71	0.15	0 of 36
+steam	yes	25.3	20.3	0	-0.26	0.29	-4.07	-0.36	2 of 61
+nyc	yes	18.1	11.77	0		0.52	-5.51	-0.34	0 of 36
+zavodskaya	no	29.5	21.15	0	2.75	-0.6	-5.58	2.01	6 of 61
+basni	yes	0.0		0					0 of 0
+scored: 8 clips, lead 15 s or more in 6, number at 10 s in 6, median error at 15/10/5 s inf/1.65/0.62, earliest holds at 10 s in 6 of 6, false numbers on 0 clips
+all in the list: 10 clips, lead 15 s or more in 8, number at 10 s in 8, median error at 15/10/5 s inf/1.07/0.62, earliest holds at 10 s in 8 of 8, false numbers on 0 clips

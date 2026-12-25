@@ -1,0 +1,36 @@
+whole app, clip gimcheon (pixabay-7503.mp4, 1920x1080, 60 fps, 2001 frames), every frame analysed (--fps 60), not held to the clip's own speed; 2026-12-24T17:59:02Z
+before: hottest sensor 51.3 C (soc-therm), load 2.19 2.88 2.07, governor schedutil schedutil 
+pinned: performance performance 
+
+$ python3 app/server.py --source clips/pixabay-7503.mp4 --config gimcheon --fps 60 --log '' --no-page --perf 1
+RUN {"clip": "gimcheon", "decoded": 2001, "frames": 2001, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 18.83, "start_s": 0.16, "frames_per_s": 106.2, "model_runs_per_s": 318.7, "python_ms_mean": 0.9, "python_ms_worst": 123.8, "register_ms_mean": 0, "delay_ms_median": null, "delay_ms_worst": null, "page": "off", "error": null}
+      3  <E> Failed to set powerConfig with error 0x32ce
+      3 VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+after: 53.7 C (cpuss-1-0-thermal)
+
+$ python3 app/server.py --source clips/pixabay-7503.mp4 --config gimcheon --fps 60 --log '' --no-page --perf 1
+RUN {"clip": "gimcheon", "decoded": 2001, "frames": 2001, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 18.82, "start_s": 0.16, "frames_per_s": 106.2, "model_runs_per_s": 318.7, "python_ms_mean": 1.0, "python_ms_worst": 127.2, "register_ms_mean": 0, "delay_ms_median": null, "delay_ms_worst": null, "page": "off", "error": null}
+      3  <E> Failed to set powerConfig with error 0x32ce
+      3 VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+after: 54.1 C (cpuss-1-0-thermal)
+
+$ python3 app/server.py --source clips/pixabay-7503.mp4 --config gimcheon --fps 60 --log '' --no-page --perf 0
+RUN {"clip": "gimcheon", "decoded": 2001, "frames": 2001, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 26.57, "start_s": 0.16, "frames_per_s": 75.3, "model_runs_per_s": 225.8, "python_ms_mean": 0.9, "python_ms_worst": 125.2, "register_ms_mean": 0, "delay_ms_median": null, "delay_ms_worst": null, "page": "off", "error": null}
+      3 VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+after: 53.0 C (ddrss-0-thermal)
+
+$ python3 app/server.py --source clips/pixabay-7503.mp4 --config gimcheon --fps 60 --log '' --wait-page --exit-at-end --perf 1
+RUN {"clip": "gimcheon", "decoded": 2001, "frames": 2001, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 18.74, "start_s": 0.17, "frames_per_s": 106.7, "model_runs_per_s": 320.1, "python_ms_mean": 1.1, "python_ms_worst": 133.3, "register_ms_mean": 0, "delay_ms_median": null, "delay_ms_worst": null, "page": "on, 1 open", "error": null}
+      3  <E> Failed to set powerConfig with error 0x32ce
+      3 VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+after: 55.2 C (ddrss-0-thermal)
+page reader got 2001 pictures, 237766099 bytes
+
+$ python3 app/server.py --source clips/pixabay-7503.mp4 --config gimcheon --fps 60 --log '' --wait-page --exit-at-end --perf 1
+RUN {"clip": "gimcheon", "decoded": 2001, "frames": 2001, "camera_frames_skipped": 0, "registration": "fixed camera", "not_registered": 0, "seconds": 18.77, "start_s": 0.17, "frames_per_s": 106.5, "model_runs_per_s": 319.6, "python_ms_mean": 1.1, "python_ms_worst": 138.9, "register_ms_mean": 0, "delay_ms_median": null, "delay_ms_worst": null, "page": "on, 1 open", "error": null}
+      3  <E> Failed to set powerConfig with error 0x32ce
+      3 VERBOSE: Replacing 317 out of 317 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+after: 56.5 C (cpu-1-0-1-thermal)
+page reader got 2001 pictures, 237766099 bytes
+
+back to: schedutil schedutil 

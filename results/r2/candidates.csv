@@ -1,0 +1,368 @@
+order,source,title,key,verdict,reason
+0,Commons,"3ES5K-425 with freight train, Ussuriysk station",f161b007,refused,zooms out during the approach (30 to 41 s); judged before the queue
+0,Commons,Regionale veloce San Paolo Solbrito,regionale,refused,under 15 s from first visible to the line; judged before the queue
+0,Commons,Frecciabianca San Paolo Solbrito,frecciabianca,refused,under 15 s from first visible to the line; judged before the queue
+0,Commons,Ibbenbueren Freight Train 01,ibbenbueren,refused,under 15 s from first visible to the line; judged before the queue
+1,Commons,ChME3-3808 with train №6706 Tumskaya - Vladimir.webm,aed2a26d,refused,cross-fade at 6 s skips part of the approach; about 13.5 s from there to the line
+2,Commons,ChS2-415 with train arrives Saki station.webm,66608daf,refused,about 4 s of approach in the still stretch
+3,Commons,ChS2-495 (modernized) with train.webm,aecbdf45,refused,the still stretch shows only the coaches passing
+4,Commons,ChS2-783 with train №129 Grodno - Simferopol.webm,f9f4db3a,refused,the still stretch shows only the coaches passing
+5,Commons,ChS2t-1003 with train №383 .webm,9c51199a,refused,about 12 s from first visible to passing; rails hidden by snow and grass
+6,Commons,ChS2t-1009 with train №130.webm,672b0849,counts,clip chs2t1009
+7,Commons,ChS6-020 with train №268 Moscow - Saint Petersburg.webm,54067ab5,refused,about 9 s from first visible to passing
+8,Commons,ChS7-123 with train arrives Saki station.webm,53b7b853,refused,camera holds still for 13.5 s at most (measured on the preview)
+9,Commons,EP1M-674 with train.webm,7e71e6e8,counts,clip ep1m674
+10,Commons,TEP70-0183 with passenger train.webm,ee339449,counts,clip tep70
+11,Commons,"TEP70BS-239 with LDPR train, Rantsevo station.webm",f5d08483,refused,the still stretch shows only the coaches passing
+12,Commons,ЧС200-007 с поездом №3 Экспресс СПб-Москва.webm,b2594a7f,counts,clip chs200
+13,Commons,2TE25Km-0002 with EP20 and passenger train.webm,e4da7ffe,refused,camera holds still for 12 s at most (measured on the preview)
+14,Commons,EG2Tv-026-025 arrives Leningradskaya platform.webm,cce3d457,refused,the still stretch shows only the coaches passing
+15,Commons,EP20-068 with train.webm,23eb8105,refused,camera holds still for 13 s at most (measured on the preview)
+16,Commons,"ChS8-073 with train, Tarasivka halt .webm",8f4436bd,counts,clip chs8_073
+17,Commons,E-KM train № 18 arrives Arsenalnaya station.webm,3218bdd6,refused,camera holds still for 1.5 s at most (measured on the preview)
+18,Commons,TEP70-0145 with passenger train.webm,04e96adb,refused,no train arrives in the still stretch
+19,Commons,EP20 with Nevsky Express.webm,81187a45,refused,camera holds still for 6 s at most (measured on the preview)
+20,Commons,"EP2K with double-decker train, Tosno.webm",a5ccec8a,refused,flowers and grass hide the rails; about 3 s of approach
+21,Commons,ES2G-048 arrives Andronovka platform.webm,7df1f0ee,refused,camera holds still for 12.5 s at most (measured on the preview)
+22,Commons,"ЧС200 с поездом Невский экспресс, ст.Тосно.webm",dc786cff,refused,camera holds still for 6.5 s at most (measured on the preview)
+23,Commons,EP2K-072 with passenger train.webm,176fd00f,refused,about 13.8 s from first visible to the line
+24,Commons,82-0615-3 with train № 381 Vadul-Siret — Bucharest.webm,05f4fa9b,counts,clip r82_0615
+25,Commons,"EP20-004 with Strizh train, ED4M-0322 and ED4M-0303, Reutovo.webm",64e0b36f,refused,no train arrives on a visible track in the still stretch
+26,Commons,"ЭП20-006 с поездом 708Н Talgo Стриж, Курский вокзал.webm",3a416594,refused,camera holds still for 14 s at most (measured on the preview)
+27,Commons,ЭП20-028 c поездом №030С Москва — Новороссийск.webm,1f47904c,refused,the still stretch shows only the coaches passing
+28,Commons,EP1-214 with train.webm,3ffa1c8a,counts,clip ep1_214
+29,Commons,"EP1M-773 with train, view between rails.webm",c213ba0c,refused,"camera lies between the rails, below the rail tops: rails and a line cannot be marked on the ground"
+30,Commons,ChS4t-600 with train.webm,d9610c77,refused,the still stretch shows only the coaches passing
+31,Commons,TEP60-0438 with train.webm,2bed6320,refused,camera holds still for 10 s at most (measured on the preview)
+32,Commons,Steam locomotive P-36 at the Fryazevo station.webm,d8862e06,refused,camera holds still for 3.5 s at most (measured on the preview)
+33,Commons,Steam locomotive P-36 at the Pavlovskyi Posad station.webm,dcfd8885,refused,the camera turns with the train before it reaches a line
+34,Commons,Steam locomotive at the Bronnitcy station.webm,a5ecf450,refused,camera holds still for 10 s at most (measured on the preview)
+35,Commons,Steam locomotive at the station Fryazevo.ogv,83962043,refused,camera holds still for 6 s at most (measured on the preview)
+36,Commons,The steam locomotives in the village of Criulino.webm,e38975e9,refused,camera holds still for 11.5 s at most (measured on the preview)
+37,Commons,2 Skoda locomotives.webm,6503d1b4,refused,camera holds still for 1.5 s at most (measured on the preview)
+38,Commons,Locomotiva chegando na Estação ferroviária-Locomotive arriving at Station train in Brazil.webm,0afaf32b,refused,"the person filming walks sideways off the track during the approach, so the rails have no fixed place in the picture"
+39,Commons,Gorgonzola ATM Treno M2 serie 300 lotto 6 in arrivo da Gessate 20171217.webm,e7798125,refused,no train arrives in the still stretch
+40,Commons,Lisboa - Santa Apolónia - LusitâniaSud Expresso (27259892517).webm,1193a5a9,refused,the still stretch shows only the coaches passing
+41,Commons,311D of DB Cargo Polska.webm,a987ec3e,refused,camera holds still for 6.5 s at most (measured on the preview)
+42,Commons,CZ Class 730 of IDS Cargo.webm,9e5be8d4,refused,camera holds still for 1.5 s at most (measured on the preview)
+43,Commons,"EU45 of PKP Cargo, railway line 271, 320 (Ostrava-Svinov – Dětmarovice, Czech Republic).webm",f83de000,counts,clip eu45
+44,Commons,"Kolín (train station), LEO Express, ZSSK Class 350.webm",f88109a3,refused,the still stretch shows only the coaches passing
+45,Commons,LEO Express.webm,4799b7da,refused,the train stands still at the platform
+46,Commons,"Pardubice hl.n. (Railjet, RegioJet, LEO Express, Pendolino).webm",14e671dd,refused,"several short shots cut together, none with 15 s of approach"
+47,Commons,1895. Прибытие поезда на вокзал Ля-Сьота ( L'Arrivee d'un train en gare de la Ciotat).ogv,a7cc9586,refused,the 1895 film: about 8 s of approach
+48,Commons,201904 A clip of Train 5629 passing through Guizhou's countryside - 2.webm,e2512d8d,refused,filmed from a moving train
+49,Commons,201904 A clip of Train 5629 passing through Guizhou's countryside.webm,23b4166d,refused,filmed from a moving train
+50,Commons,2TE10UT-0050 with passenger train.webm,911bb460,refused,about 5 s from first visible to passing
+51,Commons,2TE25KM hauling freight train with fire.webm,3ef4ae40,refused,no approach towards the camera
+52,Commons,ATAC MA 200 arriving at Vitinia station.ogv,91751dec,refused,about 5 s from first visible to passing
+53,Commons,Achenseebahn locomotive Hannah (1).webm,696d2a07,refused,no approach towards a line; the camera turns with the engine
+54,Commons,Achenseebahn locomotive Hannah (2).webm,f4028d93,refused,the engine stands still or shunts; no approach
+55,Commons,"Aln 668 609 SI, arrivo al binario 1, Stazione di Rovigo.webm",a852375f,refused,"the person filming moves sideways on the platform: rails do not register, and registration is lost before the arrival"
+56,Commons,Amtrak train 51 arriving at Thurmond.webm,358f291b,counts,clip amtrak51
+57,Commons,Arrivée d'un TER en gare de Saint-Maurice-de-Beynost en août 2021.webm,35051354,refused,about 9 s from first visible to passing
+58,Commons,Arrivée d'un train en gare des Échets (2017).webm,7705ab45,refused,about 5 s from first visible to passing
+59,Commons,Arrivée du TER de 8h04 en gare de Saint-Maurice-de-Beynost le 6 janvier 2020.webm,8d5ba271,refused,about 9 s from first visible to passing
+60,Commons,BART train arriving at Powell station.webm,e01406a8,refused,"underground platform, a few seconds of approach"
+61,Commons,BTS train arriving to Nana Station.webm,e91f43bb,refused,the video ends before the train reaches a line; about 7 s of approach
+62,Commons,C8004 passing through Shenzhen East railway station.mpg,9e7b34aa,refused,filmed from a moving train
+63,Commons,"CN mixed freight train, Bowmanville ON (2023-Apr-11).webm",18218f6d,counts,clip cn3957
+64,Commons,CN train passing through St. Catharines.webm,a594dbeb,open,not screened: ten clips counted before its turn
+65,Commons,CP 1413 Talgo TrenHotel Sud Expresso Lusitania Expresso Lisboa Sete Rios 23 Jan 2013.webm,021b0af8,open,not screened: ten clips counted before its turn
+66,Commons,Caltrain locomotive 905 passing by San Mateo.gk.webm,86c457c5,open,not screened: ten clips counted before its turn
+67,Commons,ChS4-106 with passenger train №28 Kiev-Sevastopol.webm,3e446403,open,not screened: ten clips counted before its turn
+68,Commons,ChS4t-374 with train.webm,11ae0fb4,open,not screened: ten clips counted before its turn
+69,Commons,ChS8-063 with train.webm,76e1faae,open,not screened: ten clips counted before its turn
+70,Commons,ChS8-075 with train IC 749.webm,5a65666e,open,not screened: ten clips counted before its turn
+71,Commons,Diesel railcar CD Class 842 033-3 arriving at Nemotice station September 2026.webm,368504c9,open,not screened: ten clips counted before its turn
+72,Commons,ED9M - ride on aeroexpress in Vladivostok.webm,a1728361,open,not screened: ten clips counted before its turn
+73,Commons,ED9M-pantograph passing neutral section of 25 kV catenary.webm,c9f6f904,open,not screened: ten clips counted before its turn
+74,Commons,"EP10 with trains, Kaluga-2 station.webm",446594ff,open,not screened: ten clips counted before its turn
+75,Commons,EP20-00 with Burevestnik train ride.webm,d56fe96f,open,not screened: ten clips counted before its turn
+76,Commons,"EP2K-226 with double-decker train, St Petersburg — Moscow.webm",1978970e,open,not screened: ten clips counted before its turn
+77,Commons,"ER-200 Rīgas Vagonbūves Rūpnīca, RVR - Электропоезд-Экспресс ЭР-200 - музей РЖД.webm",adea93b7,open,not screened: ten clips counted before its turn
+78,Commons,Eurostar arriving to Bruxelles Midi 171748 1.webm,2a363a96,open,not screened: ten clips counted before its turn
+79,Commons,Inbound train arriving at Lawrence station.webm,68c64986,open,not screened: ten clips counted before its turn
+80,Commons,Inbound train arriving at Orient Heights station.webm,6db3e99e,open,not screened: ten clips counted before its turn
+81,Commons,"Inbound train arriving at Sutherland Road, March 2021.webm",79ddc651,open,not screened: ten clips counted before its turn
+82,Commons,KWVR elf express passing.webm,e808f9af,open,not screened: ten clips counted before its turn
+83,Commons,"L'Arrivee d'un train en gare de la Ciotat, summer 1897.ogv",6f35b259,open,not screened: ten clips counted before its turn
+84,Commons,L'Arrivée d'un train en gare de La Ciotat (1897) par les frères Lumière.webm,6e7c0847,open,not screened: ten clips counted before its turn
+85,Commons,L'Arrivée d'un train en gare de La Ciotat (1897).webm,528b275d,open,not screened: ten clips counted before its turn
+86,Commons,L'Arrivée d'un train en gare de Saint-Maurice-de-Beynost.ogv,3356e4b8,open,not screened: ten clips counted before its turn
+87,Commons,MKZD south and west part views from freight train before reconstruction.webm,59b34c5e,open,not screened: ten clips counted before its turn
+88,Commons,New CFCLA CM Class Locomotives and EL at Spotswood heading for Dimboola - Australian Trains.webm,5de4a8d4,open,not screened: ten clips counted before its turn
+89,Commons,"Orange Line train arriving at Oak Grove station, April 2018.webm",c7962014,open,not screened: ten clips counted before its turn
+90,Commons,Outbound train arriving at Boston College station.webm,614a63d7,open,not screened: ten clips counted before its turn
+91,Commons,"Outbound train arriving at Lechmere station, 2020.webm",16e814dc,open,not screened: ten clips counted before its turn
+92,Commons,Outbound train arriving at Malden Center station (1).webm,0b4879de,open,not screened: ten clips counted before its turn
+93,Commons,Outbound train arriving at Malden Center station (2).webm,79f93b73,open,not screened: ten clips counted before its turn
+94,Commons,"Outbound train arriving at Newton Highlands station, March 2021.webm",3ed98abb,open,not screened: ten clips counted before its turn
+95,Commons,SBB-CFF-FFS train arriving at Bern train station.webm,8ed66dc7,open,not screened: ten clips counted before its turn
+96,Commons,"Siemens Charger SC-44 4623 with Amtrak train at 109 mph thru Lawton, Michigan.webm",6528bba1,open,not screened: ten clips counted before its turn
+97,Commons,Southbound Orange Line train arriving at State station.webm,b531fe8d,open,not screened: ten clips counted before its turn
+98,Commons,"Southbound train arriving at Harvard station, 2018.webm",bdfbaddf,open,not screened: ten clips counted before its turn
+99,Commons,TEP70 with train of Kim Jong-un in Vladivostok.webm,37d07d9e,open,not screened: ten clips counted before its turn
+100,Commons,"TU10-001 and TU2-167 with trains, Molodezhnaya station.webm",69578932,open,not screened: ten clips counted before its turn
+101,Commons,TU10-013 with train.webm,4aae10b5,open,not screened: ten clips counted before its turn
+102,Commons,TU7A-3018 with passenger train and TU2-273.webm,99cd61ae,open,not screened: ten clips counted before its turn
+103,Commons,Train arriving at Carmelit Downtown Station.webm,52554567,open,not screened: ten clips counted before its turn
+104,Commons,Train arriving in UlaanBaatar .webm,6d8db6c8,open,not screened: ten clips counted before its turn
+105,Commons,Train passing liminka station.webm,6a3d9b1b,open,not screened: ten clips counted before its turn
+106,Commons,"Troops Passing Over Mooder River (John Bennett-Stanford, 1899).webm",763952d5,open,not screened: ten clips counted before its turn
+107,Commons,VL40U-1384-2 with train № 265.webm,acf1d7af,open,not screened: ten clips counted before its turn
+108,Commons,VTA light rail arriving at Hamilton station.webm,1441977e,open,not screened: ten clips counted before its turn
+109,Commons,Weiche EP-Express Animation.webm,a10a8939,open,not screened: ten clips counted before its turn
+110,Commons,X60-6009+6069 arrival at Stockholms Central station.webm,23c7f2cd,open,not screened: ten clips counted before its turn
+111,Commons,"Отправление поезда 81-540.2 со станции Купчино, вид из кабины.webm",2f83bfcf,open,not screened: ten clips counted before its turn
+112,Commons,Поезд Россия прибывает на станцию Уссурийск 2015 год.ogv,ebf1119b,open,not screened: ten clips counted before its turn
+113,Commons,Прибытие первого пассажирского поезда на станцию Нижний Бестях.webm,9cb04566,open,not screened: ten clips counted before its turn
+114,Commons,Прибытие поезда 81-540.2 на станцию метро Технологический Институт из кабины.webm,41d8befb,open,not screened: ten clips counted before its turn
+115,Commons,Соединение поездов Нижний Бестях - Томмот и Томмот - Нерюнгри.webm,8ee91028,open,not screened: ten clips counted before its turn
+116,Commons,Электропоезд HRCS2-008 отправляется на Дарницу.webm,2880fe0d,open,not screened: ten clips counted before its turn
+117,Commons,ChS7-092 and ChS7-012 meeting.webm,b8dac10e,open,not screened: ten clips counted before its turn
+118,Commons,"ES1-031-032 Desiro RUS, Uzunovo station.webm",94a88edf,open,not screened: ten clips counted before its turn
+119,Commons,"ES2G front ride, Khimki - Skhodnya.webm",83bd681c,open,not screened: ten clips counted before its turn
+120,Commons,EVS1-12+EVS-11 Yamuga.webm,7cf97c86,open,not screened: ten clips counted before its turn
+121,Commons,Retro-train Moscow Er797-41 + L-2344.webm,cfc0c017,open,not screened: ten clips counted before its turn
+122,Commons,Retro-train Moscow L-3653.webm,f0012577,open,not screened: ten clips counted before its turn
+123,Commons,"ЭР1-199, станция Саки.webm",1a94a51a,open,not screened: ten clips counted before its turn
+124,Commons,2TE25K-0015.webm,41584a73,open,not screened: ten clips counted before its turn
+125,Commons,ACh2-118-114.webm,cee998b9,open,not screened: ten clips counted before its turn
+126,Commons,EG2Tv-007 and 001 at Skolkovo platform.webm,473d48fa,open,not screened: ten clips counted before its turn
+127,Commons,ESh2-022.webm,2bdbe7e3,open,not screened: ten clips counted before its turn
+128,Commons,TEM14-0027.webm,ca27f490,open,not screened: ten clips counted before its turn
+129,Commons,TEM14-0038 and VL10u-050.webm,d23a6cb2,open,not screened: ten clips counted before its turn
+130,Commons,TEM7A-0452 with laboratory car.webm,5746fc6a,open,not screened: ten clips counted before its turn
+131,Commons,ADE1.webm,8f05c906,open,not screened: ten clips counted before its turn
+132,Commons,DPKr3-001 at Kiev-Passenger station.webm,0708327e,open,not screened: ten clips counted before its turn
+133,Commons,DR1A-405 (Ukraine).webm,8c51ae1a,open,not screened: ten clips counted before its turn
+134,Commons,Pesa 620M-007.webm,c2ac151b,open,not screened: ten clips counted before its turn
+135,Commons,"TGM4A-2299 with tank cars, Buyan - Gorodok.webm",ee3922e4,open,not screened: ten clips counted before its turn
+136,Commons,VL80K-215 hauling ED9M-006209-007701.webm,759c9c67,open,not screened: ten clips counted before its turn
+137,Commons,"ED4MKu-0153, Sablino station.webm",a7016a71,open,not screened: ten clips counted before its turn
+138,Commons,"EP20-047 with Talgo 9 Strizh, Sablino station.webm",c0d845d8,open,not screened: ten clips counted before its turn
+139,Commons,"ES1 - 2 trains with speed 150 kmph, Repino.webm",58d47848,open,not screened: ten clips counted before its turn
+140,Commons,"RA2-109 and DT1-008, Privetninskoe.webm",294dc47c,open,not screened: ten clips counted before its turn
+141,Commons,"RA2-110, Molodezhnoye.webm",e9b3eff0,open,not screened: ten clips counted before its turn
+142,Commons,2ES6-104-129-11100211.webm,797a5000,open,not screened: ten clips counted before its turn
+143,Commons,"RA1-0082, Izhevsk station.webm",baad1fb8,open,not screened: ten clips counted before its turn
+144,Commons,"ЭД9Э-0008, Юдино.webm",fe604f2c,open,not screened: ten clips counted before its turn
+145,Commons,TEM19-001.webm,39387c0d,open,not screened: ten clips counted before its turn
+146,Commons,"D1-581, Rivne station.webm",70b3956e,open,not screened: ten clips counted before its turn
+147,Commons,D1-644-631.webm,29279051,open,not screened: ten clips counted before its turn
+148,Commons,"ER9P-218, Rivne.webm",266bcd04,open,not screened: ten clips counted before its turn
+149,Commons,"ER9T-746, Lviv station.webm",7f50c84f,open,not screened: ten clips counted before its turn
+150,Commons,ACh2-087.webm,ef5b0b95,open,not screened: ten clips counted before its turn
+151,Commons,ChS7-009 and A-ChS2-549.webm,69869e63,open,not screened: ten clips counted before its turn
+152,Commons,ES1-045-040.webm,bdcd5c1e,open,not screened: ten clips counted before its turn
+153,Commons,TEM7A-0108.webm,c0cd0404,open,not screened: ten clips counted before its turn
+154,Commons,ED9M-0063.webm,42bbca6a,open,not screened: ten clips counted before its turn
+155,Commons,EP3D-0007.webm,ce9c2805,open,not screened: ten clips counted before its turn
+156,Commons,2021-07-23-Vanino-2TE10MK-3149.webm,e1f823ad,open,not screened: ten clips counted before its turn
+157,Commons,2021-07-25-2te10mk-3245.webm,5431863b,open,not screened: ten clips counted before its turn
+158,Commons,Vanino-2021-2te10mk-passtr-snow.webm,415af99a,open,not screened: ten clips counted before its turn
+159,Commons,Vanino-2021-pass-train-snow.webm,d938b4c4,open,not screened: ten clips counted before its turn
+160,Commons,DR1P-098 Zelenoye - Belarus.webm,b0038e7a,open,not screened: ten clips counted before its turn
+161,Commons,"EPg-001, Zelenoye.webm",1ce37415,open,not screened: ten clips counted before its turn
+162,Commons,Паровоз в Криулино.ogv,b77a6219,open,not screened: ten clips counted before its turn
+163,Commons,"ŽS 412 (ER31), Pančevo.webm",42e2833d,open,not screened: ten clips counted before its turn
+164,Commons,BDZ EMV 31 02.webm,769982fc,open,not screened: ten clips counted before its turn
+165,Commons,BDZ EMV 31 03.webm,77972f6c,open,not screened: ten clips counted before its turn
+166,Commons,BDZ EMV 31.webm,47028c8d,open,not screened: ten clips counted before its turn
+167,Commons,BZK 87.webm,a1f20445,open,not screened: ten clips counted before its turn
+168,Commons,"Septemvri railway station, Narrow-gauge rolling stock.webm",f4a3828d,open,not screened: ten clips counted before its turn
+169,Commons,"Station Belovo, 2012.webm",a92d9352,open,not screened: ten clips counted before its turn
+170,Commons,Station Belovo.webm,64fd5607,open,not screened: ten clips counted before its turn
+171,Commons,Station Peshtera.webm,c059b63c,open,not screened: ten clips counted before its turn
+172,Commons,МБВ за София.webm,1649ac16,open,not screened: ten clips counted before its turn
+173,Commons,"AEG Dmu at Lilea station in a foggy morning, October 2016..webm",ab80c195,open,not screened: ten clips counted before its turn
+174,Commons,"Trains in Snow at Malakasa forest, December 2016..webm",cb5a77fd,open,not screened: ten clips counted before its turn
+175,Commons,ESh2-006.webm,8d2bf252,open,not screened: ten clips counted before its turn
+176,Commons,"EP2K-004, Tomsk.webm",4e6f0a6a,open,not screened: ten clips counted before its turn
+177,Commons,2024-03-23 EP09 przelot przez Ciechanów.webm,49aa0974,open,not screened: ten clips counted before its turn
+178,Commons,2024-08-15 Pesa Dart przelot przez stację Warszawa Zoo.webm,2d09a679,open,not screened: ten clips counted before its turn
+179,Commons,ED74 odjazd ze stacji Katowice (2024-06-05).webm,592d6902,open,not screened: ten clips counted before its turn
+180,Commons,810 Brtniky 2014.webm,ac80e757,open,not screened: ten clips counted before its turn
+181,Commons,854 Krystofovo Udoli.webm,59447fa1,open,not screened: ten clips counted before its turn
+182,Commons,854 Svor 2014.webm,9ee2be66,open,not screened: ten clips counted before its turn
+183,Commons,854 Video.webm,8ec9613e,open,not screened: ten clips counted before its turn
+184,Commons,99 1787 2015 SOEG.webm,f6a5b413,open,not screened: ten clips counted before its turn
+185,Commons,99 715 2015 SOEG.webm,b5a2642d,open,not screened: ten clips counted before its turn
+186,Commons,99 731 Bertsdorf 2015.webm,b391cfcb,open,not screened: ten clips counted before its turn
+187,Commons,PHV Hainsberg 2002.webm,a2816a7f,open,not screened: ten clips counted before its turn
+188,Commons,PHV Potschappel 2002.webm,f6bfd4ad,open,not screened: ten clips counted before its turn
+189,Commons,Borgo San Lorenzo R 18493 da Firenze SMN 20211017.webm,f4dd37ac,open,not screened: ten clips counted before its turn
+190,Commons,Brescia ATR 803 008 R10897 20230312.webm,f11a0020,open,not screened: ten clips counted before its turn
+191,Commons,FLP Be 4 12 23 Vedeggio fermata Magliaso Paese 20170817.webm,c34ed8e3,open,not screened: ten clips counted before its turn
+192,Commons,FLP Be 4 8 42 Tamaro uscita Agno 20170817.webm,f88d97f2,open,not screened: ten clips counted before its turn
+193,Commons,CP 2250 (42085019602).webm,bb289ea1,open,not screened: ten clips counted before its turn
+194,Commons,CP 2250 (42134200681).webm,1853ed53,open,not screened: ten clips counted before its turn
+195,Commons,CP 2281 (42130933451).webm,e6725836,open,not screened: ten clips counted before its turn
+196,Commons,CP 2281 Maquilhagem (42079322242).webm,07332c2b,open,not screened: ten clips counted before its turn
+197,Commons,CP 3579 (27260988977).webm,aa09a322,open,not screened: ten clips counted before its turn
+198,Commons,CP 5610 (40326944080).webm,bc5851b7,open,not screened: ten clips counted before its turn
+199,Commons,CP 5610 (42084455042).webm,c10a8d0a,open,not screened: ten clips counted before its turn
+200,Commons,CP 5610 Engate (28254382928).webm,cd13def1,open,not screened: ten clips counted before its turn
+201,Commons,Castelo Branco (40450843454).webm,83ce37fb,open,not screened: ten clips counted before its turn
+202,Commons,Castelo Branco CP 2257 (27288731818).webm,6175de2b,open,not screened: ten clips counted before its turn
+203,Commons,Castelo Branco CP 2259 (38934225390).webm,93d5c6e3,open,not screened: ten clips counted before its turn
+204,Commons,Castelo Branco CP 2273 (38933856370).webm,a5a7f70e,open,not screened: ten clips counted before its turn
+205,Commons,Castelo Branco CP 2280 (26800920448).webm,3c9d2eae,open,not screened: ten clips counted before its turn
+206,Commons,Castelo Branco CP 2295 (26991835958).webm,2ad7a944,open,not screened: ten clips counted before its turn
+207,Commons,Castelo Branco CP 2295 (39777569355).webm,40d62f70,open,not screened: ten clips counted before its turn
+208,Commons,Castelo Branco CP 2295 (40117672344).webm,c5f124cb,open,not screened: ten clips counted before its turn
+209,Commons,Castelo Branco CP 2295 (40631102002).webm,bb42784d,open,not screened: ten clips counted before its turn
+210,Commons,Entrocamento CP 2272 (26291819237).webm,54bf0faf,open,not screened: ten clips counted before its turn
+211,Commons,Entroncamento (41449721074).webm,b25f7009,open,not screened: ten clips counted before its turn
+212,Commons,Entroncamento CP 2291 (27356880538).webm,3c2fc1a0,open,not screened: ten clips counted before its turn
+213,Commons,Entroncamento CP 5609 (40605997475).webm,f5aa509d,open,not screened: ten clips counted before its turn
+214,Commons,Entroncamento CP 5616 (41165782181).webm,a6fbb161,open,not screened: ten clips counted before its turn
+215,Commons,Lisboa - Santa Apolónia (26671831628).webm,e46fd611,open,not screened: ten clips counted before its turn
+216,Commons,Lisboa - Santa Apolónia CP 2282 (40516417404).webm,48313981,open,not screened: ten clips counted before its turn
+217,Commons,Lisboa - Santa Apolónia CP 2320 (39647422555).webm,37cf2123,open,not screened: ten clips counted before its turn
+218,Commons,Tua 06AGO2011 Inversão (26172391178).webm,efe59a0d,open,not screened: ten clips counted before its turn
+219,Commons,CZ Class 182 of CTL Logistics.webm,79d8b778,open,not screened: ten clips counted before its turn
+220,Commons,CZ Class 213.9.webm,cdc675d0,open,not screened: ten clips counted before its turn
+221,Commons,CZ Class 386.2 of RegioJet (Bombardier Traxx MS2).webm,b7961b70,open,not screened: ten clips counted before its turn
+222,Commons,CZ Class 709.4 of CZ LOKO.webm,2e7c7815,open,not screened: ten clips counted before its turn
+223,Commons,CZ Class 740 of AWT.webm,9fbf6189,open,not screened: ten clips counted before its turn
+224,Commons,CZ Class 741 of STRABAG Rail + Plasser & Theurer SSP 100.webm,106c6c9f,open,not screened: ten clips counted before its turn
+225,Commons,CZ Class 742.7 of CZ LOKO.webm,a39ba9cb,open,not screened: ten clips counted before its turn
+226,Commons,"CZ Class 783 (783.001, 92 54 2783 001-1 CZ-RCO).webm",fd15e345,open,not screened: ten clips counted before its turn
+227,Commons,CZ Class 797.7.webm,cbfeed5d,open,not screened: ten clips counted before its turn
+228,Commons,CZ Class 943 of ČD in Najbrt livery.webm,f605ce11,open,not screened: ten clips counted before its turn
+229,Commons,CZ Class DGKu5.1.webm,357d84ef,open,not screened: ten clips counted before its turn
+230,Commons,CZ Class MUV 69.webm,db33710c,open,not screened: ten clips counted before its turn
+231,Commons,CZ Class MVTV2.3 of SZDC.webm,1e61c706,open,not screened: ten clips counted before its turn
+232,Commons,"Carrozza pilota, MDVC semi-pilot (Medie Distanze Vestiboli Centrali), railway station Bolzano, tabella speciale per treni a composizione bloccata 16.11.2010.webm",d9e8dcc8,open,not screened: ten clips counted before its turn
+233,Commons,"DB Class 102, Velim railway test circuit (Czech Republic).webm",fede709f,open,not screened: ten clips counted before its turn
+234,Commons,DH 200 of Vítkovice Doprava.webm,53498bc1,open,not screened: ten clips counted before its turn
+235,Commons,DR Class 52.8079.webm,b877d85b,open,not screened: ten clips counted before its turn
+236,Commons,"ED250 of PKP Intercity (Ostrava - Mariánské Hory, Czech Republic).webm",813ced99,open,not screened: ten clips counted before its turn
+237,Commons,EN57 of Przewozy Regionalne.webm,9102279c,open,not screened: ten clips counted before its turn
+238,Commons,KkStB Class 310.webm,5db1dabf,open,not screened: ten clips counted before its turn
+239,Commons,"Kolín (train station), ČD Class 680, ČD Class 380, ÖBB 1216.webm",14e599dd,open,not screened: ten clips counted before its turn
+240,Commons,Measuring car ERTMS of SŽDC.webm,e1609a1c,open,not screened: ten clips counted before its turn
+241,Commons,PKP Class EP09.webm,8d0d0a44,open,not screened: ten clips counted before its turn
+242,Commons,PKP Class ET22.webm,54d32d5a,open,not screened: ten clips counted before its turn
+243,Commons,PKP Class ET41.webm,d0e9e89a,open,not screened: ten clips counted before its turn
+244,Commons,PKP Class EU44.webm,524df296,open,not screened: ten clips counted before its turn
+245,Commons,PKP Class Ty42 + ČSD Class 477.webm,29e1d58d,open,not screened: ten clips counted before its turn
+246,Commons,"Pardubice hl.n. (EP09, 350, 362, 151, ÖBB 1216, 380).webm",d47e9a4d,open,not screened: ten clips counted before its turn
+247,Commons,"Pardubice hl.n., premiéra jednotky ČD railjet na spoji IC 571 „Zdeněk Fibich“ ze dne 6. května 2014.webm",f9be7a2a,open,not screened: ten clips counted before its turn
+248,Commons,Plasser & Theurer UNIMAT 09-164S.webm,0ee4e865,open,not screened: ten clips counted before its turn
+249,Commons,RegioJet + measuring car for overhead contact lines of SŽDC.webm,4d59937f,open,not screened: ten clips counted before its turn
+250,Commons,RegioJet.webm,05426d94,open,not screened: ten clips counted before its turn
+251,Commons,S-251 of Kolprem.webm,e4fb36ee,open,not screened: ten clips counted before its turn
+252,Commons,SK Class 182 of ZOS Zvolen.webm,960ae0d9,open,not screened: ten clips counted before its turn
+253,Commons,Siemens ER 20 of Vogtlandbahn.webm,67cbb159,open,not screened: ten clips counted before its turn
+254,Commons,Siemens ER20.webm,2fe05676,open,not screened: ten clips counted before its turn
+255,Commons,Siemens ES64F4 of AWT.webm,4a81f3fc,open,not screened: ten clips counted before its turn
+256,Commons,Siemens Vectron MS of ELL Austria in RegioJet service.webm,b2e71ece,open,not screened: ten clips counted before its turn
+257,Commons,Siemens Vectron MS of ELL Austria in České dráhy service.webm,d7ba064d,open,not screened: ten clips counted before its turn
+258,Commons,Siemens Vectron MS of S Rail Lease in Železničná spoločnosť Slovensko service.webm,3ca003ee,open,not screened: ten clips counted before its turn
+259,Commons,Siemens Vectron MS.webm,aec66968,open,not screened: ten clips counted before its turn
+260,Commons,Südbahn 109.webm,a1781812,open,not screened: ten clips counted before its turn
+261,Commons,"Train ferry - Villa San Giovanni (Battipaglia–Reggio di Calabria railway, Italy).webm",d9bb4c39,open,not screened: ten clips counted before its turn
+262,Commons,Transport of semi-trailers by rail - Siemens Vectron (Czech Republic).webm,d58ffddc,open,not screened: ten clips counted before its turn
+263,Commons,Velim railway test circuit (Czech Republic).webm,55f75617,open,not screened: ten clips counted before its turn
+264,Commons,ZSSK Class 131.webm,4bc88a45,open,not screened: ten clips counted before its turn
+265,Commons,ZSSK Class 183.webm,06341086,open,not screened: ten clips counted before its turn
+266,Commons,ZSSK Class 199.webm,e04e4818,open,not screened: ten clips counted before its turn
+267,Commons,ZSSK Class 210.webm,97ec16b5,open,not screened: ten clips counted before its turn
+268,Commons,ZSSK Class 240.webm,0d228ebe,open,not screened: ten clips counted before its turn
+269,Commons,ZSSK Class 350 + Measuring cars.webm,fc7a34dd,open,not screened: ten clips counted before its turn
+270,Commons,ZSSK Class 350 + contact-less track recording car of SŽDC.webm,471a732d,open,not screened: ten clips counted before its turn
+271,Commons,ZSSK Class 361.webm,f6a9a370,open,not screened: ten clips counted before its turn
+272,Commons,ZSSK Class 363.webm,71c0f90c,open,not screened: ten clips counted before its turn
+273,Commons,ZSSK Class 425.95.webm,52f762e7,open,not screened: ten clips counted before its turn
+274,Commons,ZSSK Class 475.1.webm,ba807294,open,not screened: ten clips counted before its turn
+275,Commons,ZSSK Class 475.196.webm,5988271c,open,not screened: ten clips counted before its turn
+276,Commons,ZSSK Class 712.webm,1caa33f9,open,not screened: ten clips counted before its turn
+277,Commons,ZSSK Class 721.webm,c9da38a2,open,not screened: ten clips counted before its turn
+278,Commons,ZSSK Class 731.webm,9499aa4e,open,not screened: ten clips counted before its turn
+279,Commons,ZSSK Class 746.webm,f7d4f816,open,not screened: ten clips counted before its turn
+280,Commons,ZSSK Class 750.3.webm,90d1d1b3,open,not screened: ten clips counted before its turn
+281,Commons,"ZSSK Class 754, railway line 170, 180 (Banská Bystrica – Žilina, Slovakia).webm",f715ff2e,open,not screened: ten clips counted before its turn
+282,Commons,ZSSK Class 757.webm,048f1f88,open,not screened: ten clips counted before its turn
+283,Commons,ZSSK Class 810.webm,5efcc05c,open,not screened: ten clips counted before its turn
+284,Commons,ZSSK Class 811.webm,4a910d44,open,not screened: ten clips counted before its turn
+285,Commons,ZSSK Class 813.1xx + 913.1xx.webm,54363c83,open,not screened: ten clips counted before its turn
+286,Commons,ZSSK Class 813.webm,3f0b7555,open,not screened: ten clips counted before its turn
+287,Commons,ZSSK Class 820.webm,f7f328eb,open,not screened: ten clips counted before its turn
+288,Commons,ZSSK Class 830.webm,9f619644,open,not screened: ten clips counted before its turn
+289,Commons,ZSSK Class 840.webm,11225e36,open,not screened: ten clips counted before its turn
+290,Commons,ČD Class 100.webm,4dddd4ae,open,not screened: ten clips counted before its turn
+291,Commons,ČD Class 111.webm,318434d8,open,not screened: ten clips counted before its turn
+292,Commons,ČD Class 113.webm,9d8b888c,open,not screened: ten clips counted before its turn
+293,Commons,ČD Class 130.webm,37c07cb5,open,not screened: ten clips counted before its turn
+294,Commons,ČD Class 140.webm,8d45ddcf,open,not screened: ten clips counted before its turn
+295,Commons,ČD Class 141.webm,b2498042,open,not screened: ten clips counted before its turn
+296,Commons,ČD Class 150.webm,33d1d664,open,not screened: ten clips counted before its turn
+297,Commons,ČD Class 151.webm,c23cbae2,open,not screened: ten clips counted before its turn
+298,Commons,ČD Class 162.webm,eb9c3dfa,open,not screened: ten clips counted before its turn
+299,Commons,"ČD Class 163, railway line 330, 270 (Hulín – Bohumín, Czech Republic).webm",cc21ad27,open,not screened: ten clips counted before its turn
+300,Commons,ČD Class 163.webm,0b709a46,open,not screened: ten clips counted before its turn
+301,Commons,ČD Class 230.webm,3f575bc7,open,not screened: ten clips counted before its turn
+302,Commons,ČD Class 242.webm,541003cf,open,not screened: ten clips counted before its turn
+303,Commons,ČD Class 362.webm,4a03ea2e,open,not screened: ten clips counted before its turn
+304,Commons,ČD Class 371.005.webm,408d4e2f,open,not screened: ten clips counted before its turn
+305,Commons,ČD Class 371.webm,1b9ad289,open,not screened: ten clips counted before its turn
+306,Commons,ČD Class 380.webm,011be595,open,not screened: ten clips counted before its turn
+307,Commons,ČD Class 451.webm,270a7b7f,open,not screened: ten clips counted before its turn
+308,Commons,ČD Class 460.webm,373be58f,open,not screened: ten clips counted before its turn
+309,Commons,ČD Class 471.webm,4bb075bf,open,not screened: ten clips counted before its turn
+310,Commons,ČD Class 650.webm,a12dc206,open,not screened: ten clips counted before its turn
+311,Commons,ČD Class 660.1.webm,eb56216c,open,not screened: ten clips counted before its turn
+312,Commons,ČD Class 680.webm,39eb0427,open,not screened: ten clips counted before its turn
+313,Commons,ČD Class 703.webm,59b81a54,open,not screened: ten clips counted before its turn
+314,Commons,ČD Class 704.webm,3e82d0d3,open,not screened: ten clips counted before its turn
+315,Commons,ČD Class 714.webm,f8bf94bb,open,not screened: ten clips counted before its turn
+316,Commons,ČD Class 726.webm,cc4af18e,open,not screened: ten clips counted before its turn
+317,Commons,ČD Class 729.6.webm,a18dfbfc,open,not screened: ten clips counted before its turn
+318,Commons,ČD Class 735.webm,bff9d7cf,open,not screened: ten clips counted before its turn
+319,Commons,ČD Class 742.webm,5e6047c3,open,not screened: ten clips counted before its turn
+320,Commons,ČD Class 749.webm,1349d500,open,not screened: ten clips counted before its turn
+321,Commons,ČD Class 750.2.webm,30dbd366,open,not screened: ten clips counted before its turn
+322,Commons,ČD Class 750.7.webm,bfdf9409,open,not screened: ten clips counted before its turn
+323,Commons,ČD Class 754.webm,efcc5702,open,not screened: ten clips counted before its turn
+324,Commons,ČD Class 759.webm,66c053d0,open,not screened: ten clips counted before its turn
+325,Commons,"ČD Class 799, railway turntable.webm",5ed5c085,open,not screened: ten clips counted before its turn
+326,Commons,ČD Class 809.webm,737ddadb,open,not screened: ten clips counted before its turn
+327,Commons,ČD Class 810.webm,4382e1b3,open,not screened: ten clips counted before its turn
+328,Commons,ČD Class 814 (Regionova).webm,52466940,open,not screened: ten clips counted before its turn
+329,Commons,ČD Class 831.webm,c7801ab6,open,not screened: ten clips counted before its turn
+330,Commons,ČD Class 841.webm,a7a96c84,open,not screened: ten clips counted before its turn
+331,Commons,ČD Class 842.webm,26259d22,open,not screened: ten clips counted before its turn
+332,Commons,ČD Class 843.webm,1889a854,open,not screened: ten clips counted before its turn
+333,Commons,ČD Class 844.webm,8e148477,open,not screened: ten clips counted before its turn
+334,Commons,ČD Class 851.webm,14210913,open,not screened: ten clips counted before its turn
+335,Commons,ČD Class 854.webm,c37f418e,open,not screened: ten clips counted before its turn
+336,Commons,ČD Class 892.webm,4b51e978,open,not screened: ten clips counted before its turn
+337,Commons,ČD Class 954.2.webm,7974a34b,open,not screened: ten clips counted before its turn
+338,Commons,ČD Class Bfhpvee.webm,c2b81dbb,open,not screened: ten clips counted before its turn
+339,Commons,ČD railjet.webm,cdc70edb,open,not screened: ten clips counted before its turn
+340,Commons,ČSD Class 310.0 + ČSD Class T435.0.webm,c8a70fcf,open,not screened: ten clips counted before its turn
+341,Commons,ČSD Class 422.0.webm,7857b58e,open,not screened: ten clips counted before its turn
+342,Commons,ČSD Class 433.0.webm,eb3ebcd2,open,not screened: ten clips counted before its turn
+343,Commons,ČSD Class 434.2 + ČSD Class 423.0.webm,e49e30a4,open,not screened: ten clips counted before its turn
+344,Commons,ČSD Class 464.0.webm,298a578a,open,not screened: ten clips counted before its turn
+345,Commons,ČSD Class 464.1.webm,39dc13e8,open,not screened: ten clips counted before its turn
+346,Commons,ČSD Class 464.2.webm,a32aca4f,open,not screened: ten clips counted before its turn
+347,Commons,ČSD Class 477.webm,477ff39f,open,not screened: ten clips counted before its turn
+348,Commons,ČSD Class 498.0.webm,2000ef8a,open,not screened: ten clips counted before its turn
+349,Commons,ČSD Class 498.1.webm,757af4da,open,not screened: ten clips counted before its turn
+350,Commons,ČSD Class 534.0.webm,aa59298d,open,not screened: ten clips counted before its turn
+351,Commons,ČSD Class 534.0432 + ÖBB 638.1301 (38 1301).webm,66f324aa,open,not screened: ten clips counted before its turn
+352,Commons,ČSD Class 555.3.webm,463285e6,open,not screened: ten clips counted before its turn
+353,Commons,ČSD Class 556.0 + ČSD Class T 669.0.webm,d5d41562,open,not screened: ten clips counted before its turn
+354,Commons,ČSD Class 556.0.webm,61f95cd1,open,not screened: ten clips counted before its turn
+355,Commons,ČSD Class M 131.1.webm,af897c7d,open,not screened: ten clips counted before its turn
+356,Commons,ČSD Class M 274.0.webm,05adddf4,open,not screened: ten clips counted before its turn
+357,Commons,ČSD Class T435.0 + ČSD Class T426.0.webm,645b1b37,open,not screened: ten clips counted before its turn
+358,Commons,ČSD Class T679.0.webm,df01dcb8,open,not screened: ten clips counted before its turn
+359,Commons,ČSD Class T679.1.webm,152b3058,open,not screened: ten clips counted before its turn
+360,Commons,ČSD Class T699.0.webm,2374b704,open,not screened: ten clips counted before its turn
+361,Commons,ČSD Class TU38.0.webm,1ab78b56,open,not screened: ten clips counted before its turn
+362,Commons,ČSD Class U36.0.webm,9600c7ba,open,not screened: ten clips counted before its turn
+363,Commons,ČSD Class U57.0.webm,74b8bd30,open,not screened: ten clips counted before its turn

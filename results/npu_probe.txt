@@ -1,0 +1,4 @@
+RESULT yolox_float ['cpu=1'] boxes [[68.87000274658203, 176.1199951171875, 220.99000549316406, 405.5799865722656, 0.8899999856948853]] scores over 0.3: 9 classes [6] nan 0
+RESULT yolox_float ['htp_performance_mode=1'] boxes [] scores over 0.3: 339 classes [0, 2, 3, 5, 9, 12, 32, 35] nan 0
+RESULT yolox_w8a8 ['cpu=1'] boxes [[70.6500015258789, 176.6300048828125, 220.77999877929688, 406.239990234375, 0.8799999952316284]] scores over 0.3: 9 classes [6] nan 0
+RESULT yolox_w8a8 ['htp_performance_mode=1'] boxes [[70.6500015258789, 176.6300048828125, 220.77999877929688, 406.239990234375, 0.8799999952316284]] scores over 0.3: 9 classes [6] nan 0

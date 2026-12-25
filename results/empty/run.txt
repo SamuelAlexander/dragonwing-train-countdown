@@ -1,0 +1,33 @@
+6a4db22d be866f92 84dccb4f 7121de5c ok: 41 real configs; read by the code but set by none of them: click_px crops gauge_order hfov_deg mid_order
+
+real	1m56.254s
+user	10m11.479s
+sys	1m47.622s
+e341390 w8a8: 65 frames, 0 not registered, 8 s -> results/detect/e341390.w8a8.csv
+e341390 w8a8: 65 frames, 0 not registered, 7 s -> results/detect/e341390.w8a8.c320.csv
+e341391 w8a8: 53 frames, 0 not registered, 6 s -> results/detect/e341391.w8a8.csv
+e341391 w8a8: 53 frames, 0 not registered, 6 s -> results/detect/e341391.w8a8.c320.csv
+e341392 w8a8: 74 frames, 0 not registered, 8 s -> results/detect/e341392.w8a8.csv
+e341392 w8a8: 74 frames, 0 not registered, 8 s -> results/detect/e341392.w8a8.c320.csv
+e341393 w8a8: 137 frames, 0 not registered, 15 s -> results/detect/e341393.w8a8.csv
+e341393 w8a8: 137 frames, 0 not registered, 16 s -> results/detect/e341393.w8a8.c320.csv
+e341396 w8a8: 110 frames, 0 not registered, 12 s -> results/detect/e341396.w8a8.csv
+e341396 w8a8: 110 frames, 0 not registered, 12 s -> results/detect/e341396.w8a8.c320.csv
+e218494 w8a8: 38 frames, 0 not registered, 6 s -> results/detect/e218494.w8a8.csv
+e218494 w8a8: 38 frames, 0 not registered, 6 s -> results/detect/e218494.w8a8.c320.csv
+e221838 w8a8: 98 frames, 0 not registered, 13 s -> results/detect/e221838.w8a8.csv
+e221838 w8a8: 98 frames, 0 not registered, 14 s -> results/detect/e221838.w8a8.c320.csv
+e380959 w8a8: 236 frames, 0 not registered, 15 s -> results/detect/e380959.w8a8.csv
+e380959 w8a8: 236 frames, 0 not registered, 15 s -> results/detect/e380959.w8a8.c320.csv
+e9322 w8a8: 35 frames, 0 not registered, 4 s -> results/detect/e9322.w8a8.csv
+e9322 w8a8: 35 frames, 0 not registered, 4 s -> results/detect/e9322.w8a8.c320.csv
+e255747 w8a8: 38 frames, 0 not registered, 8 s -> results/detect/e255747.w8a8.csv
+e255747 w8a8: 38 frames, 0 not registered, 8 s -> results/detect/e255747.w8a8.c320.csv
+e59447fa1 w8a8: 138 frames, 0 not registered, 13 s -> results/detect/e59447fa1.w8a8.csv
+e59447fa1 w8a8: 138 frames, 0 not registered, 11 s -> results/detect/e59447fa1.w8a8.c320.csv
+e77946 w8a8: 89 frames, 0 not registered, 10 s -> results/detect/e77946.w8a8.csv
+e77946 w8a8: 89 frames, 0 not registered, 10 s -> results/detect/e77946.w8a8.c320.csv
+e121375 w8a8: 101 frames, 0 not registered, 15 s -> results/detect/e121375.w8a8.csv
+e121375 w8a8: 101 frames, 0 not registered, 12 s -> results/detect/e121375.w8a8.c320.csv
+ec23cbae2 w8a8: 156 frames, 0 not registered, 10 s -> results/detect/ec23cbae2.w8a8.csv
+ec23cbae2 w8a8: 156 frames, 0 not registered, 8 s -> results/detect/ec23cbae2.w8a8.c320.csv
