@@ -52,7 +52,7 @@ An earlier test was worse:
 | "Earliest" time already too late, all readings | 16 of 176 | |
 | Clips with a false number | 0 of 10 | none, met |
 
-Seven of the ten had no number at all 10 s ahead, and one never got a number. Of the three that had one, the number was 0.5 s off, 4.2 s too low and 5.3 s too high. At 5 s the median error was 2.8 s.
+Seven of the ten had no number at all 10 s ahead, and one never got a number. Of the three that had one, the number was 0.5 s off, 4.2 s too low and 5.3 s too high. At 5 s the median error was 2.8 s, counting a train with no number as a miss.
 
 **Daylight only.** In two clips at dusk the detector was nearly blind: it held one train for only the last 1.8 s, and the other not at all.
 
@@ -112,7 +112,7 @@ In 7.6 minutes, 14 stretches from 11 camera views, there was no false number. Th
 ## What you need
 
 - Dragonwing IQ-9075 EVK with Ubuntu, on your network, and about 5 GB of free disk for the container (an estimate)
-- A computer or phone with a browser, in the same network
+- A computer with a browser, in the same network. A phone works for watching, but not for marking the track
 - For live use: a USB camera that gives 1920 x 1080 MJPG at 30 frames a second (I used a Logitech MX Brio), daylight, and a fixed place high above a track, where you are allowed to be. Never set anything up on railway land
 
 No railway nearby? Steps 1 to 4 use a free clip.
@@ -174,7 +174,7 @@ Click **Setup**, then **Start over** to clear the marks that came with the clip.
 *Click up the left rail, then the right rail, then the line. The app draws the rails back the way it understands them.*
 
 - Press **2. Right rail** before you click the right rail, and **3. Arrival line** before the line. The app doesn't move on by itself.
-- Zoom in with the scroll wheel. At the far end a pixel is many meters of track, so this is where care pays.
+- Zoom in with the scroll wheel. The page has no pinch zoom, so mark on a computer, not a phone. At the far end a pixel is many meters of track, so this is where care pays.
 - Click the inner edge of the rail, at least four points on each, more on a bend.
 - The far point is where a train first shows. The app guesses it from the rails; click to correct it. The two close-ups are cut around it.
 - Check the track gauge (1.435 m on most lines), type a new name such as `bridge-test` and click **Save and start**. The page says "Saved as configs/bridge-test.json" and starts counting. The names that come with this repository are protected.
@@ -256,7 +256,7 @@ The clip is 33 s long, 1920 x 1080, with the CPU clock pinned to its highest spe
 
 | What you see | What to do |
 |---|---|
-| "No picture" and an error about the source | Clips must be H.264, 8 bit. Convert others with `ffmpeg -i in.mp4 -c:v libx264 -pix_fmt yuv420p out.mp4` |
+| "No picture" and an error about the source | Clips must be H.264, 8 bit. Convert others with `ffmpeg -i in.mp4 -c:v libx264 -pix_fmt yuv420p out.mp4` (to do it on the board, first `sudo apt install ffmpeg`) |
 | The camera isn't found | Plug it in, then run `app/start_container.sh` again |
 | The camera doesn't start at a smaller size | Use `--camera-size 1920x1080`. The MX Brio refused 1280x720 |
 | "Picture moved" | `--steady` can't find the setup picture again: too dark, or the camera was turned. Mark the track again |
