@@ -119,7 +119,7 @@ No railway nearby? Steps 1 to 4 use a free clip.
 
 ## Step 1: set up the board
 
-On the board, install Docker and add Qualcomm's device and environment files, which tell Docker what the container may use (NPU, GPU, video codec). They come from [Qualcomm's Docker page](https://imsdkdocs.qualcomm.com/advanced/docker):
+On the board, install Docker and add Qualcomm's device and environment files, which tell Docker what the container may use (NPU, GPU, video codec). They come from [Qualcomm's Docker page for image 2.1.0](https://imsdkdocs.qualcomm.com/archives/2.0.0/advanced/docker):
 
 ```bash
 sudo apt update && sudo apt install docker.io qcom-fastrpc1 curl unzip git
